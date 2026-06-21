@@ -4,3 +4,27 @@ __pycache__/
 .env
 .env.*
 .vscode/
+
+# Python caches
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Airflow runtime files
+airflow.cfg
+airflow.cfg.*.bak
+webserver_config.py
+airflow-webserver.pid
+*.pid
+logs/
+
+# Local databases and backups
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated data
+data/landing/*.csv
+data/processed/
