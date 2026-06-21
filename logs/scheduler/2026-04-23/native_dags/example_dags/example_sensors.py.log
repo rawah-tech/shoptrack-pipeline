@@ -1,0 +1,617 @@
+[2026-04-23T16:15:12.519+0400] {processor.py:186} INFO - Started process (PID=101500) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:15:12.521+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:15:12.524+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:12.523+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:15:12.536+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:15:12.607+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:12.607+0400] {override.py:1912} INFO - Created Permission View: can edit on DAG:example_sensors
+[2026-04-23T16:15:12.615+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:12.614+0400] {override.py:1912} INFO - Created Permission View: can read on DAG:example_sensors
+[2026-04-23T16:15:12.625+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:12.625+0400] {override.py:1912} INFO - Created Permission View: can delete on DAG:example_sensors
+[2026-04-23T16:15:12.640+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:12.640+0400] {override.py:1912} INFO - Created Permission View: can create on DAG Run:example_sensors
+[2026-04-23T16:15:12.647+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:12.647+0400] {override.py:1912} INFO - Created Permission View: menu access on DAG Run:example_sensors
+[2026-04-23T16:15:12.655+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:12.655+0400] {override.py:1912} INFO - Created Permission View: can read on DAG Run:example_sensors
+[2026-04-23T16:15:12.665+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:12.665+0400] {override.py:1912} INFO - Created Permission View: can delete on DAG Run:example_sensors
+[2026-04-23T16:15:12.666+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:12.665+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:15:12.676+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:12.676+0400] {dag.py:3262} INFO - Creating ORM DAG for example_sensors
+[2026-04-23T16:15:12.677+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:12.677+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:15:12.696+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.185 seconds
+[2026-04-23T16:16:20.054+0400] {processor.py:186} INFO - Started process (PID=102055) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:16:20.062+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:16:20.066+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:16:20.065+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:16:20.083+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:16:20.109+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:16:20.109+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:16:20.119+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:16:20.119+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:16:20.137+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.091 seconds
+[2026-04-23T16:16:55.984+0400] {processor.py:186} INFO - Started process (PID=102289) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:16:55.986+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:16:55.990+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:16:55.989+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:16:56.005+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:16:56.032+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:16:56.032+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:16:56.044+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:16:56.043+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:16:56.062+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.085 seconds
+[2026-04-23T16:17:56.544+0400] {processor.py:186} INFO - Started process (PID=102687) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:17:56.552+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:17:56.556+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:17:56.555+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:17:56.572+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:17:56.602+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:17:56.602+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:17:56.611+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:17:56.611+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:17:56.643+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.108 seconds
+[2026-04-23T16:18:56.009+0400] {processor.py:186} INFO - Started process (PID=103081) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:18:56.011+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:18:56.015+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:18:56.014+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:18:56.028+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:18:56.046+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:18:56.045+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:18:56.055+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:18:56.055+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:18:56.068+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.069 seconds
+[2026-04-23T16:19:57.508+0400] {processor.py:186} INFO - Started process (PID=103482) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:19:57.517+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:19:57.522+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:19:57.521+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:19:57.539+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:19:57.559+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:19:57.559+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:19:57.574+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:19:57.574+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:19:57.603+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.103 seconds
+[2026-04-23T16:20:58.008+0400] {processor.py:186} INFO - Started process (PID=103910) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:20:58.017+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:20:58.022+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:20:58.021+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:20:58.039+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:20:58.056+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:20:58.056+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:20:58.062+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:20:58.062+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:20:58.078+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.079 seconds
+[2026-04-23T16:21:54.345+0400] {processor.py:186} INFO - Started process (PID=104283) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:21:54.353+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:21:54.356+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:21:54.355+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:21:54.365+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:21:54.375+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:21:54.375+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:21:54.381+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:21:54.381+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:21:54.394+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.080 seconds
+[2026-04-23T16:22:55.082+0400] {processor.py:186} INFO - Started process (PID=104695) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:22:55.090+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:22:55.093+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:22:55.092+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:22:55.107+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:22:55.132+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:22:55.132+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:22:55.147+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:22:55.146+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:22:55.171+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.094 seconds
+[2026-04-23T16:23:55.988+0400] {processor.py:186} INFO - Started process (PID=105102) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:23:55.992+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:23:55.995+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:23:55.995+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:23:56.010+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:23:56.027+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:23:56.027+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:23:56.033+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:23:56.033+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:23:56.049+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.068 seconds
+[2026-04-23T16:24:52.415+0400] {processor.py:186} INFO - Started process (PID=105471) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:24:52.424+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:24:52.428+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:24:52.427+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:24:52.445+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:24:52.473+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:24:52.472+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:24:52.482+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:24:52.482+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:24:52.499+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.093 seconds
+[2026-04-23T16:25:51.088+0400] {processor.py:186} INFO - Started process (PID=105898) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:25:51.096+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:25:51.099+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:25:51.098+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:25:51.113+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:25:51.128+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:25:51.127+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:25:51.133+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:25:51.133+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:25:51.147+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.068 seconds
+[2026-04-23T16:26:54.648+0400] {processor.py:186} INFO - Started process (PID=106311) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:26:54.651+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:26:54.655+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:26:54.654+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:26:54.675+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:26:54.703+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:26:54.703+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:26:54.712+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:26:54.712+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:26:54.730+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.091 seconds
+[2026-04-23T16:27:53.333+0400] {processor.py:186} INFO - Started process (PID=106708) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:27:53.341+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:27:53.344+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:27:53.344+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:27:53.359+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:27:53.379+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:27:53.379+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:27:53.386+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:27:53.386+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:27:53.400+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.075 seconds
+[2026-04-23T16:28:51.068+0400] {processor.py:186} INFO - Started process (PID=107095) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:28:51.076+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:28:51.079+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:28:51.079+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:28:51.094+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:28:51.121+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:28:51.120+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:28:51.135+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:28:51.135+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:28:51.162+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.101 seconds
+[2026-04-23T16:29:53.302+0400] {processor.py:186} INFO - Started process (PID=107506) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:29:53.309+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:29:53.311+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:29:53.310+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:29:53.319+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:29:53.337+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:29:53.336+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:29:53.344+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:29:53.344+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:29:53.365+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.066 seconds
+[2026-04-23T16:30:52.658+0400] {processor.py:186} INFO - Started process (PID=107918) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:30:52.667+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:30:52.671+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:30:52.670+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:30:52.686+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:30:52.712+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:30:52.712+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:30:52.726+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:30:52.726+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:30:52.753+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.103 seconds
+[2026-04-23T16:31:50.381+0400] {processor.py:186} INFO - Started process (PID=108306) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:31:50.389+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:31:50.393+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:31:50.393+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:31:50.408+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:31:50.432+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:31:50.432+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:31:50.446+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:31:50.446+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:31:50.478+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.105 seconds
+[2026-04-23T16:32:48.910+0400] {processor.py:186} INFO - Started process (PID=108692) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:32:48.919+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:32:48.924+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:32:48.923+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:32:48.940+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:32:48.966+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:32:48.966+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:32:48.980+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:32:48.980+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:32:49.011+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.109 seconds
+[2026-04-23T16:33:47.899+0400] {processor.py:186} INFO - Started process (PID=109089) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:33:47.907+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:33:47.912+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:33:47.911+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:33:47.928+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:33:47.954+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:33:47.953+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:33:47.968+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:33:47.967+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:33:47.992+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.101 seconds
+[2026-04-23T16:34:45.208+0400] {processor.py:186} INFO - Started process (PID=109473) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:34:45.216+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:34:45.220+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:34:45.219+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:34:45.235+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:34:45.256+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:34:45.255+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:34:45.262+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:34:45.262+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:34:45.279+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.079 seconds
+[2026-04-23T16:35:46.714+0400] {processor.py:186} INFO - Started process (PID=109903) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:35:46.724+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:35:46.728+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:35:46.727+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:35:46.743+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:35:46.771+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:35:46.770+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:35:46.785+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:35:46.785+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:35:46.816+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.110 seconds
+[2026-04-23T16:36:48.038+0400] {processor.py:186} INFO - Started process (PID=110314) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:36:48.047+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:36:48.051+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:36:48.051+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:36:48.067+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:36:48.088+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:36:48.088+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:36:48.095+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:36:48.095+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:36:48.110+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.080 seconds
+[2026-04-23T16:37:45.781+0400] {processor.py:186} INFO - Started process (PID=110693) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:37:45.789+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:37:45.791+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:37:45.791+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:37:45.801+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:37:45.813+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:37:45.813+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:37:45.820+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:37:45.820+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:37:45.832+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.060 seconds
+[2026-04-23T16:38:41.174+0400] {processor.py:186} INFO - Started process (PID=111072) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:38:41.182+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:38:41.186+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:38:41.185+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:38:41.203+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:38:41.228+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:38:41.227+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:38:41.238+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:38:41.237+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:38:41.259+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.098 seconds
+[2026-04-23T16:39:43.640+0400] {processor.py:186} INFO - Started process (PID=111484) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:39:43.648+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:39:43.651+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:39:43.651+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:39:43.666+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:39:43.693+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:39:43.692+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:39:43.707+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:39:43.707+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:39:43.733+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.100 seconds
+[2026-04-23T16:40:43.797+0400] {processor.py:186} INFO - Started process (PID=111878) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:40:43.804+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:40:43.806+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:40:43.806+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:40:43.814+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:40:43.827+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:40:43.827+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:40:43.834+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:40:43.834+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:40:43.847+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.056 seconds
+[2026-04-23T16:41:43.500+0400] {processor.py:186} INFO - Started process (PID=112295) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:41:43.508+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:41:43.513+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:41:43.512+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:41:43.528+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:41:43.549+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:41:43.549+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:41:43.556+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:41:43.556+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:41:43.580+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.087 seconds
+[2026-04-23T16:42:45.442+0400] {processor.py:186} INFO - Started process (PID=112717) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:42:45.450+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:42:45.453+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:42:45.453+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:42:45.468+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:42:45.487+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:42:45.487+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:42:45.494+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:42:45.494+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:42:45.507+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.072 seconds
+[2026-04-23T16:43:44.563+0400] {processor.py:186} INFO - Started process (PID=113114) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:43:44.571+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:43:44.575+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:43:44.574+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:43:44.590+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:43:44.617+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:43:44.617+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:43:44.631+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:43:44.631+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:43:44.651+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.096 seconds
+[2026-04-23T16:44:41.428+0400] {processor.py:186} INFO - Started process (PID=113484) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:44:41.439+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:44:41.442+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:44:41.442+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:44:41.458+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:44:41.483+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:44:41.482+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:44:41.496+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:44:41.496+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:44:41.527+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.106 seconds
+[2026-04-23T16:45:42.218+0400] {processor.py:186} INFO - Started process (PID=113895) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:45:42.227+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:45:42.230+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:45:42.230+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:45:42.245+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:45:42.266+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:45:42.266+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:45:42.274+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:45:42.273+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:45:42.288+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.078 seconds
+[2026-04-23T16:46:38.506+0400] {processor.py:186} INFO - Started process (PID=114295) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:46:38.514+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:46:38.517+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:46:38.517+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:46:38.524+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:46:38.537+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:46:38.537+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:46:38.552+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:46:38.552+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:46:38.580+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.082 seconds
+[2026-04-23T16:47:36.111+0400] {processor.py:186} INFO - Started process (PID=114679) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:47:36.119+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:47:36.123+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:47:36.123+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:47:36.143+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:47:36.171+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:47:36.171+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:47:36.186+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:47:36.186+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:47:36.214+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.112 seconds
+[2026-04-23T16:48:38.100+0400] {processor.py:186} INFO - Started process (PID=115088) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:48:38.108+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:48:38.112+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:48:38.111+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:48:38.127+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:48:38.149+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:48:38.148+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:48:38.162+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:48:38.161+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:48:38.190+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds
+[2026-04-23T16:49:41.888+0400] {processor.py:186} INFO - Started process (PID=115515) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:49:41.896+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:49:41.900+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:49:41.899+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:49:41.915+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:49:41.939+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:49:41.939+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:49:41.953+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:49:41.952+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:49:41.983+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.103 seconds
+[2026-04-23T16:50:36.866+0400] {processor.py:186} INFO - Started process (PID=115872) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:50:36.876+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:50:36.879+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:50:36.879+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:50:36.894+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:50:36.921+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:50:36.920+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:50:36.936+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:50:36.935+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:50:36.966+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.107 seconds
+[2026-04-23T16:51:37.194+0400] {processor.py:186} INFO - Started process (PID=116296) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:51:37.202+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:51:37.206+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:51:37.205+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:51:37.220+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:51:37.243+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:51:37.243+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:51:37.257+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:51:37.257+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:51:37.287+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.101 seconds
+[2026-04-23T16:52:35.788+0400] {processor.py:186} INFO - Started process (PID=116690) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:52:35.797+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:52:35.801+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:52:35.800+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:52:35.815+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:52:35.841+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:52:35.841+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:52:35.857+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:52:35.857+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:52:35.888+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.107 seconds
+[2026-04-23T16:53:32.887+0400] {processor.py:186} INFO - Started process (PID=117068) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:53:32.896+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:53:32.899+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:53:32.899+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:53:32.916+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:53:32.938+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:53:32.938+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:53:32.945+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:53:32.945+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:53:32.959+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.080 seconds
+[2026-04-23T16:54:30.212+0400] {processor.py:186} INFO - Started process (PID=117449) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:54:30.219+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:54:30.221+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:54:30.220+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:54:30.226+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:54:30.238+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:54:30.238+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:54:30.244+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:54:30.244+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:54:30.261+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.052 seconds
+[2026-04-23T16:55:28.849+0400] {processor.py:186} INFO - Started process (PID=117832) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:55:28.852+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:55:28.857+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:55:28.856+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:55:28.877+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:55:28.904+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:55:28.903+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:55:28.916+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:55:28.916+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:55:28.935+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.093 seconds
+[2026-04-23T16:56:26.709+0400] {processor.py:186} INFO - Started process (PID=118246) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:56:26.712+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:56:26.714+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:56:26.714+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:56:26.725+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:56:26.740+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:56:26.740+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:56:26.754+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:56:26.754+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:56:26.784+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.085 seconds
+[2026-04-23T16:57:22.354+0400] {processor.py:186} INFO - Started process (PID=118617) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:57:22.362+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:57:22.366+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:57:22.366+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:57:22.383+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:57:22.408+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:57:22.408+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:57:22.422+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:57:22.422+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:57:22.447+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.100 seconds
+[2026-04-23T16:58:23.841+0400] {processor.py:186} INFO - Started process (PID=119017) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:58:23.844+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:58:23.848+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:58:23.847+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:58:23.866+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:58:23.883+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:58:23.883+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:58:23.892+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:58:23.892+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:58:23.913+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.083 seconds
+[2026-04-23T16:59:21.219+0400] {processor.py:186} INFO - Started process (PID=119399) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:59:21.228+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T16:59:21.231+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:59:21.231+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:59:21.244+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T16:59:21.254+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:59:21.254+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:59:21.260+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:59:21.260+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T16:59:21.285+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.073 seconds
+[2026-04-23T17:00:19.889+0400] {processor.py:186} INFO - Started process (PID=119785) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:00:19.896+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:00:19.900+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:00:19.899+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:00:19.915+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:00:19.931+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:00:19.931+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:00:19.937+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:00:19.937+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:00:19.952+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.071 seconds
+[2026-04-23T17:01:21.625+0400] {processor.py:186} INFO - Started process (PID=120224) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:01:21.633+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:01:21.637+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:01:21.636+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:01:21.652+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:01:21.672+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:01:21.672+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:01:21.686+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:01:21.686+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:01:21.717+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.099 seconds
+[2026-04-23T17:02:22.932+0400] {processor.py:186} INFO - Started process (PID=120622) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:02:22.941+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:02:22.945+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:02:22.945+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:02:22.965+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:02:22.984+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:02:22.983+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:02:22.992+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:02:22.992+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:02:23.008+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.088 seconds
+[2026-04-23T17:03:21.500+0400] {processor.py:186} INFO - Started process (PID=121028) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:03:21.508+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:03:21.513+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:03:21.512+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:03:21.529+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:03:21.556+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:03:21.555+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:03:21.571+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:03:21.570+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:03:21.601+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.109 seconds
+[2026-04-23T17:04:21.758+0400] {processor.py:186} INFO - Started process (PID=121429) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:04:21.766+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:04:21.769+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:04:21.769+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:04:21.786+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:04:21.823+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:04:21.823+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:04:21.835+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:04:21.835+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:04:21.871+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.121 seconds
+[2026-04-23T17:05:21.234+0400] {processor.py:186} INFO - Started process (PID=121828) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:05:21.242+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:05:21.245+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:05:21.245+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:05:21.260+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:05:21.281+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:05:21.281+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:05:21.289+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:05:21.289+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:05:21.303+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.077 seconds
+[2026-04-23T17:06:21.271+0400] {processor.py:186} INFO - Started process (PID=122225) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:06:21.273+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:06:21.276+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:06:21.276+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:06:21.290+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:06:21.313+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:06:21.313+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:06:21.321+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:06:21.321+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:06:21.450+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.186 seconds
+[2026-04-23T17:07:22.604+0400] {processor.py:186} INFO - Started process (PID=122648) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:07:22.612+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:07:22.617+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:07:22.616+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:07:22.633+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:07:22.658+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:07:22.658+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:07:22.672+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:07:22.672+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:07:22.700+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.103 seconds
+[2026-04-23T17:08:27.486+0400] {processor.py:186} INFO - Started process (PID=123076) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:08:27.488+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:08:27.491+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:08:27.491+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:08:27.508+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:08:27.529+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:08:27.529+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:08:27.536+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:08:27.536+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:08:27.552+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.073 seconds
+[2026-04-23T17:09:33.285+0400] {processor.py:186} INFO - Started process (PID=123517) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:09:33.294+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:09:33.297+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:09:33.297+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:09:33.312+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:09:33.335+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:09:33.335+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:09:33.344+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:09:33.344+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:09:33.364+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.085 seconds
+[2026-04-23T17:10:43.517+0400] {processor.py:186} INFO - Started process (PID=123965) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:10:43.525+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:10:43.528+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:10:43.527+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:10:43.538+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:10:43.553+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:10:43.553+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:10:43.559+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:10:43.559+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:10:43.585+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.073 seconds
+[2026-04-23T17:11:21.159+0400] {processor.py:186} INFO - Started process (PID=124215) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:11:21.168+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:11:21.171+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:11:21.171+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:11:21.186+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:11:21.211+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:11:21.211+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:11:21.327+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:11:21.327+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:11:21.364+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.212 seconds
+[2026-04-23T17:12:25.695+0400] {processor.py:186} INFO - Started process (PID=124670) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:12:25.705+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:12:25.708+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:12:25.707+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:12:25.725+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:12:25.748+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:12:25.747+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:12:25.756+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:12:25.756+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:12:25.772+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.087 seconds
+[2026-04-23T17:13:23.944+0400] {processor.py:186} INFO - Started process (PID=125053) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:13:23.953+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:13:23.958+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:13:23.957+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:13:23.974+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:13:23.999+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:13:23.999+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:13:24.014+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:13:24.014+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:13:24.046+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.110 seconds
+[2026-04-23T17:14:22.909+0400] {processor.py:186} INFO - Started process (PID=125437) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:14:22.918+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:14:22.922+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:14:22.922+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:14:22.937+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:14:22.959+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:14:22.959+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:14:22.966+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:14:22.966+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:14:22.980+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.079 seconds
+[2026-04-23T17:15:20.058+0400] {processor.py:186} INFO - Started process (PID=125820) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:15:20.070+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:15:20.074+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:15:20.073+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:15:20.089+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:15:20.106+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:15:20.106+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:15:20.114+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:15:20.113+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:15:20.128+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.078 seconds
+[2026-04-23T17:16:18.821+0400] {processor.py:186} INFO - Started process (PID=126207) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:16:18.830+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:16:18.833+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:16:18.833+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:16:18.858+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:16:18.883+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:16:18.883+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:16:18.892+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:16:18.892+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:16:18.907+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.094 seconds
+[2026-04-23T17:17:19.833+0400] {processor.py:186} INFO - Started process (PID=126645) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:17:19.842+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:17:19.846+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:17:19.845+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:17:19.860+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:17:19.882+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:17:19.882+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:17:19.889+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:17:19.889+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:17:19.903+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.078 seconds
+[2026-04-23T17:18:18.885+0400] {processor.py:186} INFO - Started process (PID=127030) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:18:18.894+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:18:18.898+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:18:18.897+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:18:18.912+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:18:18.933+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:18:18.933+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:18:18.940+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:18:18.940+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:18:18.956+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.078 seconds
+[2026-04-23T17:19:17.000+0400] {processor.py:186} INFO - Started process (PID=127418) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:19:17.004+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:19:17.008+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:19:17.007+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:19:17.023+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:19:17.040+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:19:17.040+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:19:17.049+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:19:17.049+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:19:17.067+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.080 seconds
+[2026-04-23T17:20:18.660+0400] {processor.py:186} INFO - Started process (PID=127824) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:20:18.662+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:20:18.664+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:20:18.663+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:20:18.671+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:20:18.685+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:20:18.685+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:20:18.691+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:20:18.691+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:20:18.705+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.048 seconds
+[2026-04-23T17:21:16.293+0400] {processor.py:186} INFO - Started process (PID=128208) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:21:16.301+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:21:16.304+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:21:16.304+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:21:16.320+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:21:16.346+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:21:16.345+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:21:16.360+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:21:16.360+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:21:16.390+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.106 seconds
+[2026-04-23T17:21:51.062+0400] {processor.py:186} INFO - Started process (PID=128442) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:21:51.070+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:21:51.074+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:21:51.073+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:21:51.091+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:21:51.109+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:21:51.109+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:21:51.116+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:21:51.116+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:21:51.131+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.081 seconds
+[2026-04-23T17:22:50.195+0400] {processor.py:186} INFO - Started process (PID=128848) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:22:50.203+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:22:50.207+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:22:50.207+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:22:50.222+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:22:50.245+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:22:50.245+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:22:50.253+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:22:50.253+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:22:50.267+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.079 seconds
+[2026-04-23T17:23:48.549+0400] {processor.py:186} INFO - Started process (PID=129242) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:23:48.557+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:23:48.561+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:23:48.560+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:23:48.576+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:23:48.595+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:23:48.595+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:23:48.604+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:23:48.604+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:23:48.623+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.081 seconds
+[2026-04-23T17:24:47.724+0400] {processor.py:186} INFO - Started process (PID=129641) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:24:47.731+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:24:47.735+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:24:47.735+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:24:47.746+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:24:47.756+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:24:47.756+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:24:47.762+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:24:47.762+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:24:47.788+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.072 seconds
+[2026-04-23T17:25:50.757+0400] {processor.py:186} INFO - Started process (PID=130051) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:25:50.760+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:25:50.763+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:25:50.762+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:25:50.777+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:25:50.801+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:25:50.801+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:25:50.812+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:25:50.812+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:25:50.836+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.086 seconds
+[2026-04-23T17:26:51.697+0400] {processor.py:186} INFO - Started process (PID=130462) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:26:51.706+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:26:51.710+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:26:51.709+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:26:51.726+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:26:51.752+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:26:51.752+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:26:51.767+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:26:51.767+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:26:51.795+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.106 seconds
+[2026-04-23T17:27:49.931+0400] {processor.py:186} INFO - Started process (PID=130874) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:27:49.936+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:27:49.939+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:27:49.938+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:27:49.953+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:27:49.971+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:27:49.971+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:27:49.977+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:27:49.977+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:27:49.993+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.070 seconds
+[2026-04-23T17:28:49.200+0400] {processor.py:186} INFO - Started process (PID=131273) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:28:49.208+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:28:49.212+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:28:49.212+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:28:49.227+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:28:49.249+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:28:49.248+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:28:49.256+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:28:49.255+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:28:49.269+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.077 seconds
+[2026-04-23T17:29:49.282+0400] {processor.py:186} INFO - Started process (PID=131670) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:29:49.290+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:29:49.294+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:29:49.294+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:29:49.309+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:29:49.319+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:29:49.319+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:29:49.325+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:29:49.325+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:29:49.350+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.075 seconds
+[2026-04-23T17:30:48.363+0400] {processor.py:186} INFO - Started process (PID=132065) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:30:48.372+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:30:48.375+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:30:48.375+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:30:48.391+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:30:48.411+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:30:48.411+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:30:48.417+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:30:48.417+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:30:48.432+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.077 seconds
+[2026-04-23T17:31:44.167+0400] {processor.py:186} INFO - Started process (PID=132439) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:31:44.176+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:31:44.179+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:31:44.179+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:31:44.195+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:31:44.217+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:31:44.216+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:31:44.223+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:31:44.223+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:31:44.247+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.088 seconds
+[2026-04-23T17:32:44.145+0400] {processor.py:186} INFO - Started process (PID=132868) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:32:44.155+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:32:44.158+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:32:44.158+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:32:44.173+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:32:44.199+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:32:44.199+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:32:44.215+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:32:44.215+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:32:44.246+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.109 seconds
+[2026-04-23T17:33:40.016+0400] {processor.py:186} INFO - Started process (PID=133240) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:33:40.025+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:33:40.029+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:33:40.028+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:33:40.043+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:33:40.066+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:33:40.065+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:33:40.079+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:33:40.079+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:33:40.109+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.099 seconds
+[2026-04-23T17:34:35.002+0400] {processor.py:186} INFO - Started process (PID=133607) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:34:35.010+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:34:35.014+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:34:35.013+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:34:35.028+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:34:35.048+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:34:35.048+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:34:35.055+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:34:35.055+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:34:35.069+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.074 seconds
+[2026-04-23T17:35:30.633+0400] {processor.py:186} INFO - Started process (PID=133981) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:35:30.643+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:35:30.647+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:35:30.647+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:35:30.663+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:35:30.688+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:35:30.688+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:35:30.700+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:35:30.700+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:35:30.720+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.096 seconds
+[2026-04-23T17:36:26.251+0400] {processor.py:186} INFO - Started process (PID=134353) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:36:26.259+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:36:26.263+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:36:26.263+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:36:26.279+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:36:26.299+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:36:26.299+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:36:26.306+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:36:26.306+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:36:26.320+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.077 seconds
+[2026-04-23T17:37:27.591+0400] {processor.py:186} INFO - Started process (PID=134777) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:37:27.600+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:37:27.604+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:37:27.603+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:37:27.619+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:37:27.630+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:37:27.629+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:37:27.635+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:37:27.635+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:37:27.657+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.073 seconds
+[2026-04-23T17:38:25.452+0400] {processor.py:186} INFO - Started process (PID=135160) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:38:25.461+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-23T17:38:25.465+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:38:25.465+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:38:25.482+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-23T17:38:25.507+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:38:25.507+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:38:25.514+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:38:25.514+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-23T17:38:25.527+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.083 seconds
+[2026-04-24T02:11:19.006+0400] {processor.py:186} INFO - Started process (PID=135479) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-24T02:11:19.008+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-04-24T02:11:19.023+0400] {logging_mixin.py:190} INFO - [2026-04-24T02:11:19.022+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-24T02:11:19.088+0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-04-24T02:11:19.230+0400] {logging_mixin.py:190} INFO - [2026-04-24T02:11:19.229+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-24T02:11:19.320+0400] {logging_mixin.py:190} INFO - [2026-04-24T02:11:19.319+0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-04-24T02:11:19.498+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.524 seconds

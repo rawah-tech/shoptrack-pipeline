@@ -1,0 +1,42 @@
+[2026-05-01T11:47:45.052+0400] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-05-01T11:47:45.078+0400] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: shoptrack_daily_pipeline.combine_and_clean manual__2026-05-01T07:47:36.279729+00:00 [queued]>
+[2026-05-01T11:47:45.089+0400] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: shoptrack_daily_pipeline.combine_and_clean manual__2026-05-01T07:47:36.279729+00:00 [queued]>
+[2026-05-01T11:47:45.089+0400] {taskinstance.py:2867} INFO - Starting attempt 1 of 1
+[2026-05-01T11:47:45.105+0400] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): combine_and_clean> on 2026-05-01 07:47:36.279729+00:00
+[2026-05-01T11:47:45.110+0400] {warnings.py:110} WARNING - /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=12431) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-05-01T11:47:45.112+0400] {standard_task_runner.py:72} INFO - Started process 12503 to run task
+[2026-05-01T11:47:45.112+0400] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'shoptrack_daily_pipeline', 'combine_and_clean', 'manual__2026-05-01T07:47:36.279729+00:00', '--job-id', '13', '--raw', '--subdir', 'DAGS_FOLDER/shoptrack_pipeline.py', '--cfg-path', '/tmp/tmp6i76r433']
+[2026-05-01T11:47:45.113+0400] {standard_task_runner.py:105} INFO - Job 13: Subtask combine_and_clean
+[2026-05-01T11:47:45.179+0400] {task_command.py:467} INFO - Running <TaskInstance: shoptrack_daily_pipeline.combine_and_clean manual__2026-05-01T07:47:36.279729+00:00 [running]> on host KHCMS-INTERN-94.
+[2026-05-01T11:47:45.235+0400] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='shoptrack_daily_pipeline' AIRFLOW_CTX_TASK_ID='combine_and_clean' AIRFLOW_CTX_EXECUTION_DATE='2026-05-01T07:47:36.279729+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-05-01T07:47:36.279729+00:00'
+[2026-05-01T11:47:45.236+0400] {logging_mixin.py:190} INFO - Task instance is in running state
+[2026-05-01T11:47:45.236+0400] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2026-05-01T11:47:45.236+0400] {logging_mixin.py:190} INFO - Current task name:combine_and_clean state:running start_date:2026-05-01 07:47:45.079127+00:00
+[2026-05-01T11:47:45.237+0400] {logging_mixin.py:190} INFO - Dag name:shoptrack_daily_pipeline and current dag run status:running
+[2026-05-01T11:47:45.237+0400] {taskinstance.py:732} INFO - ::endgroup::
+[2026-05-01T11:47:45.255+0400] {transform.py:43} INFO - Read cleaned file: /home/developer/shoptrack-pipeline/data/processed/validated/sales_north.csv
+[2026-05-01T11:47:45.256+0400] {transform.py:44} INFO - Branch assigned for sales_north.csv: North
+[2026-05-01T11:47:45.256+0400] {transform.py:45} INFO - Row count for sales_north.csv: 476
+[2026-05-01T11:47:45.258+0400] {transform.py:43} INFO - Read cleaned file: /home/developer/shoptrack-pipeline/data/processed/validated/sales_south.csv
+[2026-05-01T11:47:45.258+0400] {transform.py:44} INFO - Branch assigned for sales_south.csv: South
+[2026-05-01T11:47:45.259+0400] {transform.py:45} INFO - Row count for sales_south.csv: 381
+[2026-05-01T11:47:45.261+0400] {transform.py:43} INFO - Read cleaned file: /home/developer/shoptrack-pipeline/data/processed/validated/sales_west.csv
+[2026-05-01T11:47:45.261+0400] {transform.py:44} INFO - Branch assigned for sales_west.csv: West
+[2026-05-01T11:47:45.261+0400] {transform.py:45} INFO - Row count for sales_west.csv: 333
+[2026-05-01T11:47:45.268+0400] {transform.py:57} INFO - Wrote combined file to /home/developer/shoptrack-pipeline/data/processed/combined_sales_2026-05-01.csv
+[2026-05-01T11:47:45.268+0400] {transform.py:58} INFO - Combined row count: 1190
+[2026-05-01T11:47:45.269+0400] {transform.py:59} INFO - Combined columns: ['transaction_id', 'product_name', 'quantity', 'unit_price', 'sale_date', 'status', 'branch', 'revenue']
+[2026-05-01T11:47:45.305+0400] {transform.py:90} INFO - Pushed combined file to XCom: /home/developer/shoptrack-pipeline/data/processed/combined_sales_2026-05-01.csv
+[2026-05-01T11:47:45.305+0400] {transform.py:91} INFO - Pushed transform summary to XCom.
+[2026-05-01T11:47:45.305+0400] {python.py:240} INFO - Done. Returned value was: None
+[2026-05-01T11:47:45.319+0400] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-05-01T11:47:45.320+0400] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=shoptrack_daily_pipeline, task_id=combine_and_clean, run_id=manual__2026-05-01T07:47:36.279729+00:00, execution_date=20260501T074736, start_date=20260501T074745, end_date=20260501T074745
+[2026-05-01T11:47:45.356+0400] {logging_mixin.py:190} INFO - Task instance in success state
+[2026-05-01T11:47:45.356+0400] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2026-05-01T11:47:45.356+0400] {logging_mixin.py:190} INFO - Dag name:shoptrack_daily_pipeline queued_at:2026-05-01 07:47:36.305658+00:00
+[2026-05-01T11:47:45.357+0400] {logging_mixin.py:190} INFO - Task hostname:KHCMS-INTERN-94. operator:PythonOperator
+[2026-05-01T11:47:45.369+0400] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-05-01T11:47:45.402+0400] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-05-01T11:47:45.406+0400] {local_task_job_runner.py:245} INFO - ::endgroup::

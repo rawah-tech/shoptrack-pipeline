@@ -1,0 +1,38 @@
+[2026-05-01T11:47:00.063+0400] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-05-01T11:47:00.086+0400] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: shoptrack_daily_pipeline.ingest_files scheduled__2026-04-30T00:00:00+00:00 [queued]>
+[2026-05-01T11:47:00.095+0400] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: shoptrack_daily_pipeline.ingest_files scheduled__2026-04-30T00:00:00+00:00 [queued]>
+[2026-05-01T11:47:00.095+0400] {taskinstance.py:2867} INFO - Starting attempt 1 of 1
+[2026-05-01T11:47:00.107+0400] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): ingest_files> on 2026-04-30 00:00:00+00:00
+[2026-05-01T11:47:00.112+0400] {warnings.py:110} WARNING - /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=11449) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-05-01T11:47:00.113+0400] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'shoptrack_daily_pipeline', 'ingest_files', 'scheduled__2026-04-30T00:00:00+00:00', '--job-id', '8', '--raw', '--subdir', 'DAGS_FOLDER/shoptrack_pipeline.py', '--cfg-path', '/tmp/tmple05mlbh']
+[2026-05-01T11:47:00.114+0400] {standard_task_runner.py:72} INFO - Started process 11478 to run task
+[2026-05-01T11:47:00.114+0400] {standard_task_runner.py:105} INFO - Job 8: Subtask ingest_files
+[2026-05-01T11:47:00.189+0400] {task_command.py:467} INFO - Running <TaskInstance: shoptrack_daily_pipeline.ingest_files scheduled__2026-04-30T00:00:00+00:00 [running]> on host KHCMS-INTERN-94.
+[2026-05-01T11:47:00.307+0400] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='shoptrack_daily_pipeline' AIRFLOW_CTX_TASK_ID='ingest_files' AIRFLOW_CTX_EXECUTION_DATE='2026-04-30T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-04-30T00:00:00+00:00'
+[2026-05-01T11:47:00.309+0400] {logging_mixin.py:190} INFO - Task instance is in running state
+[2026-05-01T11:47:00.309+0400] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2026-05-01T11:47:00.310+0400] {logging_mixin.py:190} INFO - Current task name:ingest_files state:running start_date:2026-05-01 07:47:00.086688+00:00
+[2026-05-01T11:47:00.310+0400] {logging_mixin.py:190} INFO - Dag name:shoptrack_daily_pipeline and current dag run status:running
+[2026-05-01T11:47:00.310+0400] {taskinstance.py:732} INFO - ::endgroup::
+[2026-05-01T11:47:00.322+0400] {ingest.py:37} INFO - Read file: /home/developer/shoptrack-pipeline/data/landing/sales_north.csv
+[2026-05-01T11:47:00.324+0400] {ingest.py:38} INFO - Row count for sales_north.csv: 500
+[2026-05-01T11:47:00.324+0400] {ingest.py:39} INFO - Columns for sales_north.csv: ['transaction_id', 'product_name', 'quantity', 'unit_price', 'sale_date', 'status']
+[2026-05-01T11:47:00.327+0400] {ingest.py:37} INFO - Read file: /home/developer/shoptrack-pipeline/data/landing/sales_south.csv
+[2026-05-01T11:47:00.327+0400] {ingest.py:38} INFO - Row count for sales_south.csv: 400
+[2026-05-01T11:47:00.328+0400] {ingest.py:39} INFO - Columns for sales_south.csv: ['transaction_id', 'product_name', 'quantity', 'unit_price', 'sale_date', 'status']
+[2026-05-01T11:47:00.330+0400] {ingest.py:37} INFO - Read file: /home/developer/shoptrack-pipeline/data/landing/sales_west.csv
+[2026-05-01T11:47:00.331+0400] {ingest.py:38} INFO - Row count for sales_west.csv: 350
+[2026-05-01T11:47:00.331+0400] {ingest.py:39} INFO - Columns for sales_west.csv: ['transaction_id', 'product_name', 'quantity', 'unit_price', 'sale_date', 'status']
+[2026-05-01T11:47:00.360+0400] {ingest.py:52} INFO - Pushed file paths to XCom: ['/home/developer/shoptrack-pipeline/data/landing/sales_north.csv', '/home/developer/shoptrack-pipeline/data/landing/sales_south.csv', '/home/developer/shoptrack-pipeline/data/landing/sales_west.csv']
+[2026-05-01T11:47:00.360+0400] {python.py:240} INFO - Done. Returned value was: None
+[2026-05-01T11:47:00.377+0400] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-05-01T11:47:00.377+0400] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=shoptrack_daily_pipeline, task_id=ingest_files, run_id=scheduled__2026-04-30T00:00:00+00:00, execution_date=20260430T000000, start_date=20260501T074700, end_date=20260501T074700
+[2026-05-01T11:47:00.422+0400] {logging_mixin.py:190} INFO - Task instance in success state
+[2026-05-01T11:47:00.423+0400] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2026-05-01T11:47:00.424+0400] {logging_mixin.py:190} INFO - Dag name:shoptrack_daily_pipeline queued_at:2026-05-01 07:46:48.496521+00:00
+[2026-05-01T11:47:00.424+0400] {logging_mixin.py:190} INFO - Task hostname:KHCMS-INTERN-94. operator:PythonOperator
+[2026-05-01T11:47:00.451+0400] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-05-01T11:47:00.501+0400] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-05-01T11:47:00.504+0400] {local_task_job_runner.py:245} INFO - ::endgroup::

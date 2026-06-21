@@ -1,0 +1,935 @@
+[2026-04-23T16:15:56.685+0400] {processor.py:186} INFO - Started process (PID=101904) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:15:56.686+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:15:56.690+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:56.689+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:15:56.694+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:56.694+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:15:56.695+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:56.695+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:15:56.696+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:15:56.708+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.032 seconds
+[2026-04-23T16:17:05.369+0400] {processor.py:186} INFO - Started process (PID=102356) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:17:05.378+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:17:05.382+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:17:05.382+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:17:05.387+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:17:05.386+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:17:05.388+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:17:05.388+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:17:05.388+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:17:05.404+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.043 seconds
+[2026-04-23T16:18:06.784+0400] {processor.py:186} INFO - Started process (PID=102758) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:18:06.793+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:18:06.796+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:18:06.796+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:18:06.801+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:18:06.800+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:18:06.802+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:18:06.802+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:18:06.802+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:18:06.820+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.044 seconds
+[2026-04-23T16:19:06.857+0400] {processor.py:186} INFO - Started process (PID=103155) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:19:06.866+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:19:06.870+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:19:06.870+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:19:06.876+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:19:06.875+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:19:06.876+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:19:06.876+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:19:06.876+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:19:06.892+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.043 seconds
+[2026-04-23T16:20:09.359+0400] {processor.py:186} INFO - Started process (PID=103566) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:20:09.367+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:20:09.371+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:20:09.370+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:20:09.376+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:20:09.375+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:20:09.377+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:20:09.377+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:20:09.377+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:20:09.392+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.042 seconds
+[2026-04-23T16:21:10.356+0400] {processor.py:186} INFO - Started process (PID=103995) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:21:10.365+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:21:10.369+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:21:10.368+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:21:10.375+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:21:10.374+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:21:10.376+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:21:10.376+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:21:10.376+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:21:10.390+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.044 seconds
+[2026-04-23T16:22:07.354+0400] {processor.py:186} INFO - Started process (PID=104374) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:22:07.361+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:22:07.363+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:22:07.363+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:22:07.366+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:22:07.365+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:22:07.366+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:22:07.366+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:22:07.366+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:22:07.376+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.028 seconds
+[2026-04-23T16:23:07.927+0400] {processor.py:186} INFO - Started process (PID=104788) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:23:07.935+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:23:07.938+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:23:07.937+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:23:07.943+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:23:07.942+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:23:07.943+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:23:07.943+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:23:07.943+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:23:07.958+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.038 seconds
+[2026-04-23T16:24:08.794+0400] {processor.py:186} INFO - Started process (PID=105187) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:24:08.802+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:24:08.806+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:24:08.805+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:24:08.811+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:24:08.810+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:24:08.812+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:24:08.812+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:24:08.812+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:24:08.826+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.042 seconds
+[2026-04-23T16:25:08.284+0400] {processor.py:186} INFO - Started process (PID=105581) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:25:08.292+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:25:08.296+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:25:08.296+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:25:08.301+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:25:08.300+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:25:08.301+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:25:08.301+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:25:08.301+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:25:08.315+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.039 seconds
+[2026-04-23T16:26:06.463+0400] {processor.py:186} INFO - Started process (PID=105998) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:26:06.471+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:26:06.475+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:26:06.474+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:26:06.479+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:26:06.478+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:26:06.480+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:26:06.480+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:26:06.480+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:26:06.492+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.035 seconds
+[2026-04-23T16:27:09.152+0400] {processor.py:186} INFO - Started process (PID=106409) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:27:09.161+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:27:09.165+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:27:09.164+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:27:09.170+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:27:09.169+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:27:09.171+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:27:09.170+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:27:09.171+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:27:09.187+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.044 seconds
+[2026-04-23T16:28:06.539+0400] {processor.py:186} INFO - Started process (PID=106794) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:28:06.548+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:28:06.552+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:28:06.551+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:28:06.557+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:28:06.556+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:28:06.557+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:28:06.557+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:28:06.558+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:28:06.573+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.041 seconds
+[2026-04-23T16:29:06.322+0400] {processor.py:186} INFO - Started process (PID=107195) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:29:06.331+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:29:06.334+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:29:06.334+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:29:06.340+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:29:06.339+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:29:06.340+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:29:06.340+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:29:06.341+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:29:06.359+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.045 seconds
+[2026-04-23T16:30:09.754+0400] {processor.py:186} INFO - Started process (PID=107606) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:30:09.762+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:30:09.766+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:30:09.766+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:30:09.771+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:30:09.770+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:30:09.772+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:30:09.772+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:30:09.772+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:30:09.787+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.041 seconds
+[2026-04-23T16:31:09.687+0400] {processor.py:186} INFO - Started process (PID=108033) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:31:09.695+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:31:09.698+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:31:09.698+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:31:09.703+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:31:09.702+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:31:09.703+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:31:09.703+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:31:09.703+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:31:09.717+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.038 seconds
+[2026-04-23T16:32:07.790+0400] {processor.py:186} INFO - Started process (PID=108420) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:32:07.798+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:32:07.802+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:32:07.801+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:32:07.806+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:32:07.806+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:32:07.807+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:32:07.807+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:32:07.807+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:32:07.820+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.038 seconds
+[2026-04-23T16:33:05.626+0400] {processor.py:186} INFO - Started process (PID=108804) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:33:05.635+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:33:05.639+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:33:05.639+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:33:05.644+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:33:05.643+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:33:05.644+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:33:05.644+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:33:05.645+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:33:05.659+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.042 seconds
+[2026-04-23T16:34:03.723+0400] {processor.py:186} INFO - Started process (PID=109191) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:34:03.731+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:34:03.735+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:34:03.735+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:34:03.740+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:34:03.739+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:34:03.740+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:34:03.740+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:34:03.741+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:34:03.755+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.041 seconds
+[2026-04-23T16:35:02.155+0400] {processor.py:186} INFO - Started process (PID=109575) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:35:02.163+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:35:02.168+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:35:02.167+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:35:02.172+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:35:02.171+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:35:02.173+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:35:02.173+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:35:02.174+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:35:02.188+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.041 seconds
+[2026-04-23T16:36:03.698+0400] {processor.py:186} INFO - Started process (PID=110015) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:36:03.707+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:36:03.710+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:36:03.710+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:36:03.715+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:36:03.714+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:36:03.716+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:36:03.716+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:36:03.716+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:36:03.731+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.041 seconds
+[2026-04-23T16:37:04.652+0400] {processor.py:186} INFO - Started process (PID=110414) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:37:04.660+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:37:04.664+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:37:04.663+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:37:04.668+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:37:04.668+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:37:04.669+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:37:04.669+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:37:04.669+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:37:04.684+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.040 seconds
+[2026-04-23T16:38:01.387+0400] {processor.py:186} INFO - Started process (PID=110799) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:38:01.392+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:38:01.415+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:38:01.411+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:38:01.433+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:38:01.432+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:38:01.433+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:38:01.433+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:38:01.433+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:38:01.441+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.058 seconds
+[2026-04-23T16:38:57.787+0400] {processor.py:186} INFO - Started process (PID=111174) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:38:57.795+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:38:57.799+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:38:57.799+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:38:57.804+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:38:57.803+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:38:57.805+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:38:57.804+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:38:57.805+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:38:57.820+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.041 seconds
+[2026-04-23T16:40:00.554+0400] {processor.py:186} INFO - Started process (PID=111584) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:40:00.562+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:40:00.566+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:40:00.565+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:40:00.570+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:40:00.569+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:40:00.571+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:40:00.571+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:40:00.571+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:40:00.585+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.039 seconds
+[2026-04-23T16:41:00.923+0400] {processor.py:186} INFO - Started process (PID=112008) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:41:00.926+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:41:00.927+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:41:00.927+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:41:00.929+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:41:00.928+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:41:00.929+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:41:00.929+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:41:00.929+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:41:00.935+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.017 seconds
+[2026-04-23T16:41:59.987+0400] {processor.py:186} INFO - Started process (PID=112409) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:41:59.995+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:41:59.998+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:41:59.998+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:42:00.003+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:42:00.002+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:42:00.004+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:42:00.003+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:42:00.004+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:42:00.016+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.037 seconds
+[2026-04-23T16:43:01.018+0400] {processor.py:186} INFO - Started process (PID=112829) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:43:01.027+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:43:01.032+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:43:01.031+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:43:01.039+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:43:01.037+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:43:01.039+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:43:01.039+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:43:01.040+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:43:01.060+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.049 seconds
+[2026-04-23T16:44:00.043+0400] {processor.py:186} INFO - Started process (PID=113214) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:44:00.051+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:44:00.055+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:44:00.055+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:44:00.060+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:44:00.059+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:44:00.061+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:44:00.060+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:44:00.061+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:44:00.075+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.039 seconds
+[2026-04-23T16:44:57.824+0400] {processor.py:186} INFO - Started process (PID=113596) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:44:57.833+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:44:57.837+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:44:57.837+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:44:57.842+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:44:57.841+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:44:57.842+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:44:57.842+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:44:57.843+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:44:57.857+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.041 seconds
+[2026-04-23T16:45:56.213+0400] {processor.py:186} INFO - Started process (PID=114012) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:45:56.221+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:45:56.224+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:45:56.224+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:45:56.229+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:45:56.228+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:45:56.229+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:45:56.229+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:45:56.230+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:45:56.244+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.039 seconds
+[2026-04-23T16:46:55.657+0400] {processor.py:186} INFO - Started process (PID=114407) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:46:55.665+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:46:55.669+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:46:55.668+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:46:55.674+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:46:55.673+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:46:55.675+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:46:55.674+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:46:55.675+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:46:55.688+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.039 seconds
+[2026-04-23T16:47:53.735+0400] {processor.py:186} INFO - Started process (PID=114792) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:47:53.744+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:47:53.747+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:47:53.747+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:47:53.752+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:47:53.751+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:47:53.752+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:47:53.752+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:47:53.753+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:47:53.768+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.040 seconds
+[2026-04-23T16:48:55.154+0400] {processor.py:186} INFO - Started process (PID=115200) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:48:55.162+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:48:55.166+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:48:55.165+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:48:55.171+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:48:55.170+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:48:55.171+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:48:55.171+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:48:55.172+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:48:55.186+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.041 seconds
+[2026-04-23T16:49:57.468+0400] {processor.py:186} INFO - Started process (PID=115615) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:49:57.470+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:49:57.473+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:49:57.472+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:49:57.477+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:49:57.476+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:49:57.477+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:49:57.477+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:49:57.477+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:49:57.488+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.027 seconds
+[2026-04-23T16:50:53.363+0400] {processor.py:186} INFO - Started process (PID=115984) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:50:53.371+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:50:53.375+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:50:53.374+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:50:53.379+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:50:53.378+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:50:53.380+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:50:53.380+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:50:53.380+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:50:53.393+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.038 seconds
+[2026-04-23T16:51:53.415+0400] {processor.py:186} INFO - Started process (PID=116408) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:51:53.424+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:51:53.427+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:51:53.426+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:51:53.432+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:51:53.431+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:51:53.432+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:51:53.432+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:51:53.432+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:51:53.445+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.037 seconds
+[2026-04-23T16:52:51.504+0400] {processor.py:186} INFO - Started process (PID=116790) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:52:51.512+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:52:51.516+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:52:51.516+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:52:51.521+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:52:51.520+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:52:51.521+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:52:51.521+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:52:51.522+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:52:51.536+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.040 seconds
+[2026-04-23T16:53:50.170+0400] {processor.py:186} INFO - Started process (PID=117180) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:53:50.178+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:53:50.182+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:53:50.181+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:53:50.186+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:53:50.186+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:53:50.187+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:53:50.187+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:53:50.187+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:53:50.209+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.046 seconds
+[2026-04-23T16:54:45.546+0400] {processor.py:186} INFO - Started process (PID=117549) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:54:45.548+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:54:45.551+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:54:45.551+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:54:45.556+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:54:45.555+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:54:45.556+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:54:45.556+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:54:45.556+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:54:45.570+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.031 seconds
+[2026-04-23T16:55:46.472+0400] {processor.py:186} INFO - Started process (PID=117946) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:55:46.481+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:55:46.485+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:55:46.484+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:55:46.492+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:55:46.490+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:55:46.492+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:55:46.492+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:55:46.493+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:55:46.508+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.048 seconds
+[2026-04-23T16:56:43.175+0400] {processor.py:186} INFO - Started process (PID=118358) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:56:43.184+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:56:43.188+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:56:43.188+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:56:43.193+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:56:43.193+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:56:43.194+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:56:43.194+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:56:43.194+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:56:43.208+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.041 seconds
+[2026-04-23T16:57:39.293+0400] {processor.py:186} INFO - Started process (PID=118733) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:57:39.302+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:57:39.306+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:57:39.305+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:57:39.311+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:57:39.310+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:57:39.311+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:57:39.311+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:57:39.311+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:57:39.325+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.040 seconds
+[2026-04-23T16:58:39.426+0400] {processor.py:186} INFO - Started process (PID=119130) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:58:39.434+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:58:39.435+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:58:39.435+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:58:39.439+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:58:39.438+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:58:39.439+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:58:39.439+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:58:39.439+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:58:39.449+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.027 seconds
+[2026-04-23T16:59:38.289+0400] {processor.py:186} INFO - Started process (PID=119515) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:59:38.297+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T16:59:38.301+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:59:38.300+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:59:38.305+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:59:38.304+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T16:59:38.306+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:59:38.306+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T16:59:38.306+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T16:59:38.319+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.038 seconds
+[2026-04-23T17:00:37.426+0400] {processor.py:186} INFO - Started process (PID=119899) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:00:37.429+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:00:37.432+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:00:37.431+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:00:37.436+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:00:37.436+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:00:37.437+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:00:37.437+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:00:37.437+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:00:37.451+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.031 seconds
+[2026-04-23T17:01:39.565+0400] {processor.py:186} INFO - Started process (PID=120340) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:01:39.573+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:01:39.578+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:01:39.577+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:01:39.583+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:01:39.582+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:01:39.584+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:01:39.583+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:01:39.584+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:01:39.599+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.042 seconds
+[2026-04-23T17:02:36.978+0400] {processor.py:186} INFO - Started process (PID=120724) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:02:36.986+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:02:36.989+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:02:36.988+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:02:36.994+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:02:36.993+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:02:36.994+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:02:36.994+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:02:36.994+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:02:37.008+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.038 seconds
+[2026-04-23T17:03:38.448+0400] {processor.py:186} INFO - Started process (PID=121144) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:03:38.455+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:03:38.459+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:03:38.459+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:03:38.464+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:03:38.463+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:03:38.464+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:03:38.464+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:03:38.464+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:03:38.478+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.038 seconds
+[2026-04-23T17:04:37.818+0400] {processor.py:186} INFO - Started process (PID=121531) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:04:37.828+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:04:37.832+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:04:37.831+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:04:37.836+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:04:37.835+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:04:37.837+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:04:37.836+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:04:37.837+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:04:37.851+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.040 seconds
+[2026-04-23T17:05:38.854+0400] {processor.py:186} INFO - Started process (PID=121944) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:05:38.863+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:05:38.866+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:05:38.866+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:05:38.871+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:05:38.871+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:05:38.872+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:05:38.872+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:05:38.872+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:05:38.886+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.039 seconds
+[2026-04-23T17:06:39.754+0400] {processor.py:186} INFO - Started process (PID=122366) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:06:39.764+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:06:39.768+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:06:39.767+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:06:39.773+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:06:39.772+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:06:39.774+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:06:39.773+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:06:39.774+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:06:39.788+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.042 seconds
+[2026-04-23T17:07:38.857+0400] {processor.py:186} INFO - Started process (PID=122752) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:07:38.866+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:07:38.870+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:07:38.870+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:07:38.875+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:07:38.874+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:07:38.875+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:07:38.875+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:07:38.875+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:07:38.885+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.036 seconds
+[2026-04-23T17:08:43.103+0400] {processor.py:186} INFO - Started process (PID=123176) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:08:43.111+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:08:43.115+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:08:43.114+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:08:43.120+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:08:43.119+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:08:43.120+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:08:43.120+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:08:43.121+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:08:43.137+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.041 seconds
+[2026-04-23T17:09:49.446+0400] {processor.py:186} INFO - Started process (PID=123617) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:09:49.455+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:09:49.459+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:09:49.458+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:09:49.464+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:09:49.463+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:09:49.465+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:09:49.465+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:09:49.465+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:09:49.480+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.041 seconds
+[2026-04-23T17:11:01.007+0400] {processor.py:186} INFO - Started process (PID=124090) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:11:01.017+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:11:01.021+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:11:01.020+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:11:01.025+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:11:01.024+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:11:01.026+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:11:01.025+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:11:01.026+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:11:01.040+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.040 seconds
+[2026-04-23T17:12:12.956+0400] {processor.py:186} INFO - Started process (PID=124583) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:12:12.964+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:12:12.968+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:12:12.967+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:12:12.973+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:12:12.972+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:12:12.973+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:12:12.973+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:12:12.973+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:12:12.990+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.042 seconds
+[2026-04-23T17:13:11.584+0400] {processor.py:186} INFO - Started process (PID=124969) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:13:11.593+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:13:11.596+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:13:11.596+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:13:11.601+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:13:11.601+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:13:11.602+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:13:11.602+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:13:11.602+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:13:11.616+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.040 seconds
+[2026-04-23T17:14:09.299+0400] {processor.py:186} INFO - Started process (PID=125353) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:14:09.308+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:14:09.313+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:14:09.312+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:14:09.318+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:14:09.317+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:14:09.318+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:14:09.318+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:14:09.319+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:14:09.333+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.042 seconds
+[2026-04-23T17:15:07.782+0400] {processor.py:186} INFO - Started process (PID=125736) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:15:07.785+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:15:07.788+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:15:07.787+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:15:07.793+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:15:07.792+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:15:07.793+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:15:07.793+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:15:07.794+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:15:07.807+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.033 seconds
+[2026-04-23T17:16:06.699+0400] {processor.py:186} INFO - Started process (PID=126135) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:16:06.708+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:16:06.712+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:16:06.711+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:16:06.716+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:16:06.716+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:16:06.717+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:16:06.717+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:16:06.717+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:16:06.731+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.039 seconds
+[2026-04-23T17:17:07.180+0400] {processor.py:186} INFO - Started process (PID=126561) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:17:07.183+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:17:07.186+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:17:07.185+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:17:07.191+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:17:07.190+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:17:07.191+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:17:07.191+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:17:07.191+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:17:07.201+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.030 seconds
+[2026-04-23T17:18:05.251+0400] {processor.py:186} INFO - Started process (PID=126946) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:18:05.260+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:18:05.263+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:18:05.263+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:18:05.268+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:18:05.267+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:18:05.268+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:18:05.268+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:18:05.268+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:18:05.280+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.041 seconds
+[2026-04-23T17:19:05.436+0400] {processor.py:186} INFO - Started process (PID=127341) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:19:05.445+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:19:05.449+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:19:05.449+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:19:05.455+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:19:05.454+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:19:05.455+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:19:05.455+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:19:05.455+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:19:05.470+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.041 seconds
+[2026-04-23T17:20:09.360+0400] {processor.py:186} INFO - Started process (PID=127766) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:20:09.368+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:20:09.372+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:20:09.371+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:20:09.377+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:20:09.376+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:20:09.377+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:20:09.377+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:20:09.378+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:20:09.391+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.039 seconds
+[2026-04-23T17:21:07.952+0400] {processor.py:186} INFO - Started process (PID=128152) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:21:07.955+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:21:07.959+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:21:07.958+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:21:07.964+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:21:07.963+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:21:07.965+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:21:07.964+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:21:07.965+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:21:07.980+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.037 seconds
+[2026-04-23T17:22:09.542+0400] {processor.py:186} INFO - Started process (PID=128578) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:22:09.551+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:22:09.555+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:22:09.554+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:22:09.559+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:22:09.558+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:22:09.560+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:22:09.559+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:22:09.560+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:22:09.575+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.040 seconds
+[2026-04-23T17:23:07.177+0400] {processor.py:186} INFO - Started process (PID=128971) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:23:07.179+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:23:07.180+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:23:07.180+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:23:07.182+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:23:07.182+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:23:07.183+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:23:07.183+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:23:07.183+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:23:07.190+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.019 seconds
+[2026-04-23T17:24:05.983+0400] {processor.py:186} INFO - Started process (PID=129369) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:24:05.986+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:24:05.988+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:24:05.988+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:24:05.993+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:24:05.992+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:24:05.993+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:24:05.993+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:24:05.994+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:24:06.008+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.032 seconds
+[2026-04-23T17:25:04.875+0400] {processor.py:186} INFO - Started process (PID=129754) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:25:04.884+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:25:04.889+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:25:04.888+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:25:04.894+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:25:04.893+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:25:04.895+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:25:04.894+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:25:04.895+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:25:04.910+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.042 seconds
+[2026-04-23T17:26:08.446+0400] {processor.py:186} INFO - Started process (PID=130177) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:26:08.454+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:26:08.458+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:26:08.457+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:26:08.463+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:26:08.462+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:26:08.463+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:26:08.463+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:26:08.463+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:26:08.478+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.039 seconds
+[2026-04-23T17:27:07.898+0400] {processor.py:186} INFO - Started process (PID=130597) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:27:07.906+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:27:07.909+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:27:07.908+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:27:07.914+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:27:07.913+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:27:07.915+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:27:07.915+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:27:07.915+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:27:07.928+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.040 seconds
+[2026-04-23T17:28:08.278+0400] {processor.py:186} INFO - Started process (PID=131002) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:28:08.280+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:28:08.283+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:28:08.283+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:28:08.288+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:28:08.287+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:28:08.288+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:28:08.288+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:28:08.288+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:28:08.302+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.032 seconds
+[2026-04-23T17:29:07.954+0400] {processor.py:186} INFO - Started process (PID=131399) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:29:07.961+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:29:07.963+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:29:07.963+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:29:07.966+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:29:07.965+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:29:07.966+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:29:07.966+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:29:07.966+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:29:07.973+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.024 seconds
+[2026-04-23T17:30:07.856+0400] {processor.py:186} INFO - Started process (PID=131796) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:30:07.865+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:30:07.868+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:30:07.868+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:30:07.873+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:30:07.872+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:30:07.874+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:30:07.874+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:30:07.874+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:30:07.889+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.041 seconds
+[2026-04-23T17:31:05.880+0400] {processor.py:186} INFO - Started process (PID=132179) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:31:05.882+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:31:05.885+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:31:05.885+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:31:05.889+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:31:05.888+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:31:05.890+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:31:05.890+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:31:05.890+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:31:05.904+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.032 seconds
+[2026-04-23T17:32:02.917+0400] {processor.py:186} INFO - Started process (PID=132569) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:32:02.926+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:32:02.929+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:32:02.929+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:32:02.934+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:32:02.933+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:32:02.935+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:32:02.935+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:32:02.935+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:32:02.949+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.039 seconds
+[2026-04-23T17:33:02.965+0400] {processor.py:186} INFO - Started process (PID=132994) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:33:02.973+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:33:02.977+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:33:02.976+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:33:02.982+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:33:02.981+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:33:02.982+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:33:02.982+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:33:02.982+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:33:02.993+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.035 seconds
+[2026-04-23T17:33:58.240+0400] {processor.py:186} INFO - Started process (PID=133354) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:33:58.242+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:33:58.245+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:33:58.245+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:33:58.249+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:33:58.248+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:33:58.250+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:33:58.249+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:33:58.250+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:33:58.260+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.027 seconds
+[2026-04-23T17:34:53.127+0400] {processor.py:186} INFO - Started process (PID=133721) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:34:53.136+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:34:53.141+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:34:53.140+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:34:53.148+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:34:53.146+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:34:53.148+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:34:53.148+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:34:53.148+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:34:53.166+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.048 seconds
+[2026-04-23T17:35:48.973+0400] {processor.py:186} INFO - Started process (PID=134095) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:35:48.981+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:35:48.987+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:35:48.986+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:35:48.992+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:35:48.991+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:35:48.993+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:35:48.993+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:35:48.993+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:35:49.010+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.046 seconds
+[2026-04-23T17:36:45.138+0400] {processor.py:186} INFO - Started process (PID=134467) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:36:45.146+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:36:45.149+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:36:45.149+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:36:45.154+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:36:45.153+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:36:45.154+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:36:45.154+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:36:45.155+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:36:45.167+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.036 seconds
+[2026-04-23T17:37:45.595+0400] {processor.py:186} INFO - Started process (PID=134905) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:37:45.605+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-23T17:37:45.609+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:37:45.608+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:37:45.614+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:37:45.612+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-23T17:37:45.614+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:37:45.614+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-23T17:37:45.614+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-23T17:37:45.628+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.041 seconds
+[2026-04-24T01:36:27.349+0400] {processor.py:186} INFO - Started process (PID=135437) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-24T01:36:27.350+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-24T01:36:27.353+0400] {logging_mixin.py:190} INFO - [2026-04-24T01:36:27.352+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-24T01:36:27.360+0400] {logging_mixin.py:190} INFO - [2026-04-24T01:36:27.358+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-24T01:36:27.360+0400] {logging_mixin.py:190} INFO - [2026-04-24T01:36:27.360+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-24T01:36:27.361+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-24T01:36:27.378+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.038 seconds
+[2026-04-24T02:12:01.847+0400] {processor.py:186} INFO - Started process (PID=135537) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-24T02:12:01.850+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-24T02:12:01.852+0400] {logging_mixin.py:190} INFO - [2026-04-24T02:12:01.852+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-24T02:12:01.856+0400] {logging_mixin.py:190} INFO - [2026-04-24T02:12:01.855+0400] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-24T02:12:01.857+0400] {logging_mixin.py:190} INFO - [2026-04-24T02:12:01.856+0400] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-24T02:12:01.857+0400] {processor.py:927} WARNING - No viable dags retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-24T02:12:01.869+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.028 seconds

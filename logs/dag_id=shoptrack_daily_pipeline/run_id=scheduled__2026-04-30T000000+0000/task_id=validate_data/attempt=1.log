@@ -1,0 +1,42 @@
+[2026-05-01T11:47:02.585+0400] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-05-01T11:47:02.620+0400] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: shoptrack_daily_pipeline.validate_data scheduled__2026-04-30T00:00:00+00:00 [queued]>
+[2026-05-01T11:47:02.635+0400] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: shoptrack_daily_pipeline.validate_data scheduled__2026-04-30T00:00:00+00:00 [queued]>
+[2026-05-01T11:47:02.635+0400] {taskinstance.py:2867} INFO - Starting attempt 1 of 1
+[2026-05-01T11:47:02.650+0400] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): validate_data> on 2026-04-30 00:00:00+00:00
+[2026-05-01T11:47:02.656+0400] {warnings.py:110} WARNING - /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=11497) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-05-01T11:47:02.657+0400] {standard_task_runner.py:72} INFO - Started process 11530 to run task
+[2026-05-01T11:47:02.658+0400] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'shoptrack_daily_pipeline', 'validate_data', 'scheduled__2026-04-30T00:00:00+00:00', '--job-id', '9', '--raw', '--subdir', 'DAGS_FOLDER/shoptrack_pipeline.py', '--cfg-path', '/tmp/tmpga_sszsv']
+[2026-05-01T11:47:02.659+0400] {standard_task_runner.py:105} INFO - Job 9: Subtask validate_data
+[2026-05-01T11:47:02.768+0400] {task_command.py:467} INFO - Running <TaskInstance: shoptrack_daily_pipeline.validate_data scheduled__2026-04-30T00:00:00+00:00 [running]> on host KHCMS-INTERN-94.
+[2026-05-01T11:47:02.985+0400] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='shoptrack_daily_pipeline' AIRFLOW_CTX_TASK_ID='validate_data' AIRFLOW_CTX_EXECUTION_DATE='2026-04-30T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-04-30T00:00:00+00:00'
+[2026-05-01T11:47:02.988+0400] {logging_mixin.py:190} INFO - Task instance is in running state
+[2026-05-01T11:47:02.989+0400] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2026-05-01T11:47:02.989+0400] {logging_mixin.py:190} INFO - Current task name:validate_data state:running start_date:2026-05-01 07:47:02.620675+00:00
+[2026-05-01T11:47:02.990+0400] {logging_mixin.py:190} INFO - Dag name:shoptrack_daily_pipeline and current dag run status:running
+[2026-05-01T11:47:02.990+0400] {taskinstance.py:732} INFO - ::endgroup::
+[2026-05-01T11:47:03.054+0400] {validate.py:41} INFO - File sales_north.csv failed checks -> null quantity: 8, negative unit_price: 6, duplicate transaction_id: 10
+[2026-05-01T11:47:03.054+0400] {validate.py:48} INFO - Removed 24 invalid rows from sales_north.csv
+[2026-05-01T11:47:03.061+0400] {validate.py:57} INFO - Wrote cleaned file to /home/developer/shoptrack-pipeline/data/processed/validated/sales_north.csv
+[2026-05-01T11:47:03.063+0400] {validate.py:58} INFO - Cleaned row count for sales_north.csv: 476
+[2026-05-01T11:47:03.069+0400] {validate.py:41} INFO - File sales_south.csv failed checks -> null quantity: 3, negative unit_price: 12, duplicate transaction_id: 4
+[2026-05-01T11:47:03.070+0400] {validate.py:48} INFO - Removed 19 invalid rows from sales_south.csv
+[2026-05-01T11:47:03.073+0400] {validate.py:57} INFO - Wrote cleaned file to /home/developer/shoptrack-pipeline/data/processed/validated/sales_south.csv
+[2026-05-01T11:47:03.074+0400] {validate.py:58} INFO - Cleaned row count for sales_south.csv: 381
+[2026-05-01T11:47:03.078+0400] {validate.py:41} INFO - File sales_west.csv failed checks -> null quantity: 8, negative unit_price: 5, duplicate transaction_id: 4
+[2026-05-01T11:47:03.079+0400] {validate.py:48} INFO - Removed 17 invalid rows from sales_west.csv
+[2026-05-01T11:47:03.082+0400] {validate.py:57} INFO - Wrote cleaned file to /home/developer/shoptrack-pipeline/data/processed/validated/sales_west.csv
+[2026-05-01T11:47:03.083+0400] {validate.py:58} INFO - Cleaned row count for sales_west.csv: 333
+[2026-05-01T11:47:03.135+0400] {validate.py:95} INFO - Pushed cleaned file paths to XCom: ['/home/developer/shoptrack-pipeline/data/processed/validated/sales_north.csv', '/home/developer/shoptrack-pipeline/data/processed/validated/sales_south.csv', '/home/developer/shoptrack-pipeline/data/processed/validated/sales_west.csv']
+[2026-05-01T11:47:03.136+0400] {validate.py:96} INFO - Pushed validation summaries to XCom.
+[2026-05-01T11:47:03.136+0400] {python.py:240} INFO - Done. Returned value was: None
+[2026-05-01T11:47:03.159+0400] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-05-01T11:47:03.159+0400] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=shoptrack_daily_pipeline, task_id=validate_data, run_id=scheduled__2026-04-30T00:00:00+00:00, execution_date=20260430T000000, start_date=20260501T074702, end_date=20260501T074703
+[2026-05-01T11:47:03.217+0400] {logging_mixin.py:190} INFO - Task instance in success state
+[2026-05-01T11:47:03.218+0400] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2026-05-01T11:47:03.219+0400] {logging_mixin.py:190} INFO - Dag name:shoptrack_daily_pipeline queued_at:2026-05-01 07:46:48.496521+00:00
+[2026-05-01T11:47:03.219+0400] {logging_mixin.py:190} INFO - Task hostname:KHCMS-INTERN-94. operator:PythonOperator
+[2026-05-01T11:47:03.236+0400] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-05-01T11:47:03.290+0400] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-05-01T11:47:03.293+0400] {local_task_job_runner.py:245} INFO - ::endgroup::

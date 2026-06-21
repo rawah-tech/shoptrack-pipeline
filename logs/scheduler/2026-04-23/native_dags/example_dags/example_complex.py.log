@@ -1,0 +1,603 @@
+[2026-04-23T16:15:55.447+0400] {processor.py:186} INFO - Started process (PID=101897) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:15:55.448+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:15:55.451+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:55.450+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:15:55.466+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:15:55.536+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:55.536+0400] {override.py:1912} INFO - Created Permission View: can edit on DAG:example_complex
+[2026-04-23T16:15:55.544+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:55.544+0400] {override.py:1912} INFO - Created Permission View: can read on DAG:example_complex
+[2026-04-23T16:15:55.551+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:55.550+0400] {override.py:1912} INFO - Created Permission View: can delete on DAG:example_complex
+[2026-04-23T16:15:55.567+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:55.567+0400] {override.py:1912} INFO - Created Permission View: can create on DAG Run:example_complex
+[2026-04-23T16:15:55.574+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:55.574+0400] {override.py:1912} INFO - Created Permission View: menu access on DAG Run:example_complex
+[2026-04-23T16:15:55.581+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:55.581+0400] {override.py:1912} INFO - Created Permission View: can read on DAG Run:example_complex
+[2026-04-23T16:15:55.587+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:55.587+0400] {override.py:1912} INFO - Created Permission View: can delete on DAG Run:example_complex
+[2026-04-23T16:15:55.588+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:55.587+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:15:55.595+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:55.595+0400] {dag.py:3262} INFO - Creating ORM DAG for example_complex
+[2026-04-23T16:15:55.596+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:55.596+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:15:55.615+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.177 seconds
+[2026-04-23T16:17:04.218+0400] {processor.py:186} INFO - Started process (PID=102343) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:17:04.221+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:17:04.225+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:17:04.224+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:17:04.247+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:17:04.270+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:17:04.270+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:17:04.279+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:17:04.279+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:17:04.297+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.088 seconds
+[2026-04-23T16:18:05.536+0400] {processor.py:186} INFO - Started process (PID=102751) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:18:05.545+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:18:05.549+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:18:05.548+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:18:05.568+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:18:05.601+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:18:05.600+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:18:05.610+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:18:05.610+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:18:05.633+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.105 seconds
+[2026-04-23T16:19:06.396+0400] {processor.py:186} INFO - Started process (PID=103148) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:19:06.404+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:19:06.408+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:19:06.407+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:19:06.425+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:19:06.447+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:19:06.447+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:19:06.453+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:19:06.453+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:19:06.469+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.082 seconds
+[2026-04-23T16:20:08.986+0400] {processor.py:186} INFO - Started process (PID=103559) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:20:08.995+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:20:08.999+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:20:08.998+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:20:09.016+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:20:09.047+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:20:09.047+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:20:09.066+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:20:09.066+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:20:09.097+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.119 seconds
+[2026-04-23T16:21:09.073+0400] {processor.py:186} INFO - Started process (PID=103982) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:21:09.081+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:21:09.085+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:21:09.084+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:21:09.102+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:21:09.131+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:21:09.131+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:21:09.144+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:21:09.144+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:21:09.168+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.104 seconds
+[2026-04-23T16:22:06.931+0400] {processor.py:186} INFO - Started process (PID=104367) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:22:06.944+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:22:06.960+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:22:06.956+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:22:07.015+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:22:07.089+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:22:07.089+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:22:07.095+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:22:07.095+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:22:07.111+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.221 seconds
+[2026-04-23T16:23:07.370+0400] {processor.py:186} INFO - Started process (PID=104775) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:23:07.378+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:23:07.382+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:23:07.381+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:23:07.398+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:23:07.428+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:23:07.428+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:23:07.439+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:23:07.438+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:23:07.464+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.102 seconds
+[2026-04-23T16:24:08.515+0400] {processor.py:186} INFO - Started process (PID=105186) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:24:08.524+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:24:08.528+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:24:08.527+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:24:08.545+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:24:08.575+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:24:08.575+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:24:08.584+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:24:08.584+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:24:08.603+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.095 seconds
+[2026-04-23T16:25:07.030+0400] {processor.py:186} INFO - Started process (PID=105568) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:25:07.033+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:25:07.037+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:25:07.036+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:25:07.055+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:25:07.089+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:25:07.089+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:25:07.101+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:25:07.100+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:25:07.118+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.096 seconds
+[2026-04-23T16:26:05.337+0400] {processor.py:186} INFO - Started process (PID=105985) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:26:05.346+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:26:05.350+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:26:05.349+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:26:05.369+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:26:05.386+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:26:05.386+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:26:05.394+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:26:05.394+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:26:05.409+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.085 seconds
+[2026-04-23T16:27:07.910+0400] {processor.py:186} INFO - Started process (PID=106396) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:27:07.918+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:27:07.921+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:27:07.921+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:27:07.937+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:27:07.967+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:27:07.967+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:27:07.979+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:27:07.979+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:27:08.000+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.098 seconds
+[2026-04-23T16:28:05.394+0400] {processor.py:186} INFO - Started process (PID=106787) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:28:05.402+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:28:05.405+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:28:05.405+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:28:05.420+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:28:05.436+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:28:05.435+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:28:05.442+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:28:05.441+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:28:05.454+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.072 seconds
+[2026-04-23T16:29:05.068+0400] {processor.py:186} INFO - Started process (PID=107180) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:29:05.076+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:29:05.079+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:29:05.079+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:29:05.096+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:29:05.124+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:29:05.124+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:29:05.138+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:29:05.138+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:29:05.168+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.108 seconds
+[2026-04-23T16:30:08.608+0400] {processor.py:186} INFO - Started process (PID=107605) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:30:08.616+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:30:08.619+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:30:08.618+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:30:08.634+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:30:08.652+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:30:08.651+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:30:08.657+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:30:08.657+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:30:08.672+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.072 seconds
+[2026-04-23T16:31:09.008+0400] {processor.py:186} INFO - Started process (PID=108032) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:31:09.011+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:31:09.015+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:31:09.015+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:31:09.032+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:31:09.057+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:31:09.057+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:31:09.071+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:31:09.071+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:31:09.102+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.104 seconds
+[2026-04-23T16:32:06.544+0400] {processor.py:186} INFO - Started process (PID=108407) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:32:06.553+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:32:06.557+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:32:06.556+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:32:06.579+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:32:06.604+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:32:06.604+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:32:06.614+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:32:06.614+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:32:06.635+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.099 seconds
+[2026-04-23T16:33:04.484+0400] {processor.py:186} INFO - Started process (PID=108803) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:33:04.493+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:33:04.497+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:33:04.497+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:33:04.514+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:33:04.540+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:33:04.540+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:33:04.547+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:33:04.547+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:33:04.566+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.090 seconds
+[2026-04-23T16:34:03.479+0400] {processor.py:186} INFO - Started process (PID=109190) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:34:03.487+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:34:03.491+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:34:03.490+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:34:03.508+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:34:03.534+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:34:03.533+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:34:03.544+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:34:03.544+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:34:03.560+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.088 seconds
+[2026-04-23T16:35:00.906+0400] {processor.py:186} INFO - Started process (PID=109574) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:35:00.915+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:35:00.920+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:35:00.919+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:35:00.936+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:35:00.966+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:35:00.966+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:35:00.979+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:35:00.979+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:35:01.003+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.105 seconds
+[2026-04-23T16:36:02.765+0400] {processor.py:186} INFO - Started process (PID=110002) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:36:02.773+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:36:02.777+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:36:02.777+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:36:02.793+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:36:02.819+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:36:02.818+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:36:02.841+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:36:02.840+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:36:02.867+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.110 seconds
+[2026-04-23T16:37:02.495+0400] {processor.py:186} INFO - Started process (PID=110413) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:37:02.504+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:37:02.508+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:37:02.508+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:37:02.524+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:37:02.554+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:37:02.554+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:37:02.565+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:37:02.565+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:37:02.589+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.101 seconds
+[2026-04-23T16:38:00.237+0400] {processor.py:186} INFO - Started process (PID=110786) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:38:00.246+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:38:00.251+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:38:00.250+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:38:00.269+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:38:00.290+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:38:00.290+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:38:00.296+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:38:00.296+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:38:00.311+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.082 seconds
+[2026-04-23T16:38:56.531+0400] {processor.py:186} INFO - Started process (PID=111173) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:38:56.539+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:38:56.542+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:38:56.542+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:38:56.559+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:38:56.591+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:38:56.591+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:38:56.601+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:38:56.600+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:38:56.624+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.100 seconds
+[2026-04-23T16:39:59.413+0400] {processor.py:186} INFO - Started process (PID=111583) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:39:59.421+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:39:59.426+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:39:59.425+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:39:59.442+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:39:59.463+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:39:59.463+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:39:59.469+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:39:59.469+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:39:59.483+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.080 seconds
+[2026-04-23T16:41:00.041+0400] {processor.py:186} INFO - Started process (PID=112007) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:41:00.048+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:41:00.050+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:41:00.050+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:41:00.058+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:41:00.094+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:41:00.094+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:41:00.103+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:41:00.103+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:41:00.118+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.082 seconds
+[2026-04-23T16:41:59.548+0400] {processor.py:186} INFO - Started process (PID=112408) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:41:59.556+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:41:59.560+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:41:59.559+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:41:59.576+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:41:59.597+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:41:59.597+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:41:59.603+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:41:59.603+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:41:59.616+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.076 seconds
+[2026-04-23T16:42:59.770+0400] {processor.py:186} INFO - Started process (PID=112816) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:42:59.779+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:42:59.783+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:42:59.782+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:42:59.798+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:42:59.833+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:42:59.833+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:42:59.845+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:42:59.845+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:42:59.865+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.103 seconds
+[2026-04-23T16:43:58.887+0400] {processor.py:186} INFO - Started process (PID=113201) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:43:58.895+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:43:58.899+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:43:58.899+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:43:58.913+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:43:58.925+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:43:58.924+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:43:58.930+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:43:58.930+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:43:58.957+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.078 seconds
+[2026-04-23T16:44:56.574+0400] {processor.py:186} INFO - Started process (PID=113595) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:44:56.584+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:44:56.587+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:44:56.587+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:44:56.604+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:44:56.635+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:44:56.635+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:44:56.648+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:44:56.648+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:44:56.679+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.113 seconds
+[2026-04-23T16:45:55.996+0400] {processor.py:186} INFO - Started process (PID=114011) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:45:56.005+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:45:56.009+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:45:56.008+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:45:56.026+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:45:56.055+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:45:56.054+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:45:56.063+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:45:56.063+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:45:56.084+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.096 seconds
+[2026-04-23T16:46:54.837+0400] {processor.py:186} INFO - Started process (PID=114406) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:46:54.845+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:46:54.849+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:46:54.848+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:46:54.864+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:46:54.893+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:46:54.892+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:46:54.907+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:46:54.907+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:46:54.936+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.106 seconds
+[2026-04-23T16:47:52.490+0400] {processor.py:186} INFO - Started process (PID=114791) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:47:52.498+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:47:52.502+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:47:52.501+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:47:52.517+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:47:52.550+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:47:52.549+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:47:52.564+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:47:52.564+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:47:52.588+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.106 seconds
+[2026-04-23T16:48:53.298+0400] {processor.py:186} INFO - Started process (PID=115187) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:48:53.306+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:48:53.310+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:48:53.309+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:48:53.326+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:48:53.356+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:48:53.356+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:48:53.371+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:48:53.371+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:48:53.400+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.111 seconds
+[2026-04-23T16:49:56.337+0400] {processor.py:186} INFO - Started process (PID=115602) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:49:56.346+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:49:56.351+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:49:56.350+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:49:56.371+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:49:56.390+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:49:56.390+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:49:56.396+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:49:56.396+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:49:56.409+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.082 seconds
+[2026-04-23T16:50:52.111+0400] {processor.py:186} INFO - Started process (PID=115971) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:50:52.118+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:50:52.121+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:50:52.121+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:50:52.137+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:50:52.162+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:50:52.162+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:50:52.176+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:50:52.176+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:50:52.208+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.104 seconds
+[2026-04-23T16:51:52.277+0400] {processor.py:186} INFO - Started process (PID=116395) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:51:52.286+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:51:52.289+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:51:52.289+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:51:52.304+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:51:52.330+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:51:52.330+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:51:52.336+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:51:52.336+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:51:52.351+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.081 seconds
+[2026-04-23T16:52:51.000+0400] {processor.py:186} INFO - Started process (PID=116789) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:52:51.013+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:52:51.018+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:52:51.017+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:52:51.033+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:52:51.061+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:52:51.061+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:52:51.075+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:52:51.075+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:52:51.101+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.108 seconds
+[2026-04-23T16:53:49.024+0400] {processor.py:186} INFO - Started process (PID=117179) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:53:49.032+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:53:49.036+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:53:49.036+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:53:49.052+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:53:49.072+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:53:49.072+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:53:49.079+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:53:49.079+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:53:49.093+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.077 seconds
+[2026-04-23T16:54:45.278+0400] {processor.py:186} INFO - Started process (PID=117548) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:54:45.287+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:54:45.291+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:54:45.290+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:54:45.307+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:54:45.330+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:54:45.330+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:54:45.336+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:54:45.336+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:54:45.349+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.079 seconds
+[2026-04-23T16:55:45.325+0400] {processor.py:186} INFO - Started process (PID=117945) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:55:45.334+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:55:45.338+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:55:45.337+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:55:45.354+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:55:45.377+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:55:45.377+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:55:45.384+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:55:45.384+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:55:45.398+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.079 seconds
+[2026-04-23T16:56:42.029+0400] {processor.py:186} INFO - Started process (PID=118345) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:56:42.037+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:56:42.040+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:56:42.040+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:56:42.056+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:56:42.076+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:56:42.075+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:56:42.082+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:56:42.081+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:56:42.095+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.073 seconds
+[2026-04-23T16:57:38.150+0400] {processor.py:186} INFO - Started process (PID=118732) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:57:38.158+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:57:38.159+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:57:38.159+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:57:38.165+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:57:38.177+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:57:38.177+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:57:38.184+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:57:38.183+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:57:38.200+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.054 seconds
+[2026-04-23T16:58:38.974+0400] {processor.py:186} INFO - Started process (PID=119129) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:58:38.982+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:58:38.985+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:58:38.984+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:58:38.996+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:58:39.012+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:58:39.012+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:58:39.019+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:58:39.019+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:58:39.037+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.071 seconds
+[2026-04-23T16:59:37.044+0400] {processor.py:186} INFO - Started process (PID=119502) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:59:37.047+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T16:59:37.050+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:59:37.049+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:59:37.065+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T16:59:37.094+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:59:37.093+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:59:37.108+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:59:37.108+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T16:59:37.137+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.102 seconds
+[2026-04-23T17:00:36.859+0400] {processor.py:186} INFO - Started process (PID=119898) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:00:36.868+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:00:36.872+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:00:36.871+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:00:36.887+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:00:36.907+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:00:36.907+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:00:36.913+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:00:36.913+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:00:36.927+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.076 seconds
+[2026-04-23T17:01:38.423+0400] {processor.py:186} INFO - Started process (PID=120339) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:01:38.432+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:01:38.436+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:01:38.435+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:01:38.451+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:01:38.474+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:01:38.474+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:01:38.480+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:01:38.480+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:01:38.495+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.079 seconds
+[2026-04-23T17:02:35.823+0400] {processor.py:186} INFO - Started process (PID=120723) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:02:35.832+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:02:35.836+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:02:35.835+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:02:35.851+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:02:35.867+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:02:35.867+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:02:35.873+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:02:35.873+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:02:35.887+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.071 seconds
+[2026-04-23T17:03:37.908+0400] {processor.py:186} INFO - Started process (PID=121137) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:03:37.916+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:03:37.918+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:03:37.917+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:03:37.929+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:03:37.942+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:03:37.942+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:03:37.948+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:03:37.948+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:03:37.960+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.062 seconds
+[2026-04-23T17:04:36.993+0400] {processor.py:186} INFO - Started process (PID=121530) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:04:37.000+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:04:37.004+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:04:37.004+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:04:37.019+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:04:37.041+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:04:37.041+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:04:37.048+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:04:37.047+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:04:37.061+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.076 seconds
+[2026-04-23T17:05:37.608+0400] {processor.py:186} INFO - Started process (PID=121931) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:05:37.617+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:05:37.620+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:05:37.620+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:05:37.636+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:05:37.665+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:05:37.664+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:05:37.678+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:05:37.678+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:05:37.706+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.107 seconds
+[2026-04-23T17:06:38.598+0400] {processor.py:186} INFO - Started process (PID=122353) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:06:38.608+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:06:38.612+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:06:38.611+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:06:38.629+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:06:38.661+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:06:38.661+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:06:38.673+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:06:38.672+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:06:38.691+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.096 seconds
+[2026-04-23T17:07:37.567+0400] {processor.py:186} INFO - Started process (PID=122751) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:07:37.575+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:07:37.580+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:07:37.579+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:07:37.599+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:07:37.627+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:07:37.627+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:07:37.747+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:07:37.747+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:07:37.786+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.229 seconds
+[2026-04-23T17:08:42.071+0400] {processor.py:186} INFO - Started process (PID=123175) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:08:42.080+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:08:42.084+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:08:42.083+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:08:42.099+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:08:42.121+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:08:42.121+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:08:42.129+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:08:42.129+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:08:42.252+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.188 seconds
+[2026-04-23T17:09:48.613+0400] {processor.py:186} INFO - Started process (PID=123616) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:09:48.621+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:09:48.624+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:09:48.624+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:09:48.639+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:09:48.657+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:09:48.657+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:09:48.663+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:09:48.663+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:09:48.676+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.072 seconds
+[2026-04-23T17:10:59.647+0400] {processor.py:186} INFO - Started process (PID=124077) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:10:59.655+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:10:59.659+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:10:59.658+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:10:59.676+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:10:59.707+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:10:59.707+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:10:59.725+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:10:59.725+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:10:59.860+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.222 seconds
+[2026-04-23T17:12:12.428+0400] {processor.py:186} INFO - Started process (PID=124580) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:12:12.437+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:12:12.441+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:12:12.440+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:12:12.456+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:12:12.486+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:12:12.486+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:12:12.501+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:12:12.500+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:12:12.531+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.112 seconds
+[2026-04-23T17:13:10.311+0400] {processor.py:186} INFO - Started process (PID=124968) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:13:10.319+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:13:10.323+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:13:10.322+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:13:10.340+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:13:10.369+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:13:10.369+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:13:10.382+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:13:10.382+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:13:10.411+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.108 seconds
+[2026-04-23T17:14:08.829+0400] {processor.py:186} INFO - Started process (PID=125352) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:14:08.838+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:14:08.842+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:14:08.842+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:14:08.859+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:14:08.880+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:14:08.880+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:14:08.886+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:14:08.886+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:14:08.901+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.080 seconds
+[2026-04-23T17:15:06.644+0400] {processor.py:186} INFO - Started process (PID=125735) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:15:06.653+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:15:06.657+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:15:06.657+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:15:06.674+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:15:06.700+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:15:06.700+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:15:06.707+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:15:06.707+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:15:06.723+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.086 seconds
+[2026-04-23T17:16:05.557+0400] {processor.py:186} INFO - Started process (PID=126120) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:16:05.564+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:16:05.566+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:16:05.565+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:16:05.574+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:16:05.592+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:16:05.592+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:16:05.599+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:16:05.598+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:16:05.615+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.063 seconds
+[2026-04-23T17:17:06.505+0400] {processor.py:186} INFO - Started process (PID=126560) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:17:06.513+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:17:06.515+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:17:06.515+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:17:06.526+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:17:06.540+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:17:06.539+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:17:06.547+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:17:06.547+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:17:06.561+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.064 seconds
+[2026-04-23T17:18:03.992+0400] {processor.py:186} INFO - Started process (PID=126933) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:18:04.000+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:18:04.004+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:18:04.003+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:18:04.019+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:18:04.051+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:18:04.050+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:18:04.065+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:18:04.065+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:18:04.095+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.111 seconds
+[2026-04-23T17:19:04.285+0400] {processor.py:186} INFO - Started process (PID=127328) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:19:04.293+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:19:04.295+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:19:04.295+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:19:04.308+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:19:04.323+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:19:04.322+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:19:04.329+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:19:04.329+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:19:04.351+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.072 seconds
+[2026-04-23T17:20:08.214+0400] {processor.py:186} INFO - Started process (PID=127753) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:20:08.222+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:20:08.225+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:20:08.225+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:20:08.243+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:20:08.265+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:20:08.265+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:20:08.271+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:20:08.271+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:20:08.285+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.079 seconds
+[2026-04-23T17:21:06.810+0400] {processor.py:186} INFO - Started process (PID=128139) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:21:06.820+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:21:06.824+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:21:06.823+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:21:06.842+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:21:06.861+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:21:06.861+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:21:06.868+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:21:06.868+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:21:06.881+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.081 seconds
+[2026-04-23T17:22:08.285+0400] {processor.py:186} INFO - Started process (PID=128577) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:22:08.294+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:22:08.298+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:22:08.297+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:22:08.314+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:22:08.344+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:22:08.344+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:22:08.356+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:22:08.356+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:22:08.388+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.111 seconds
+[2026-04-23T17:23:05.922+0400] {processor.py:186} INFO - Started process (PID=128960) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:23:05.931+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:23:05.934+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:23:05.934+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:23:05.950+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:23:05.982+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:23:05.981+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:23:05.996+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:23:05.996+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:23:06.022+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.108 seconds
+[2026-04-23T17:24:04.834+0400] {processor.py:186} INFO - Started process (PID=129356) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:24:04.841+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:24:04.845+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:24:04.845+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:24:04.860+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:24:04.881+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:24:04.881+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:24:04.887+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:24:04.887+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:24:04.903+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.077 seconds
+[2026-04-23T17:25:04.401+0400] {processor.py:186} INFO - Started process (PID=129753) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:25:04.409+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:25:04.413+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:25:04.413+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:25:04.429+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:25:04.447+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:25:04.447+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:25:04.454+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:25:04.454+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:25:04.467+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.074 seconds
+[2026-04-23T17:26:07.302+0400] {processor.py:186} INFO - Started process (PID=130164) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:26:07.311+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:26:07.315+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:26:07.314+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:26:07.331+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:26:07.353+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:26:07.353+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:26:07.359+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:26:07.359+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:26:07.372+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.078 seconds
+[2026-04-23T17:27:07.542+0400] {processor.py:186} INFO - Started process (PID=130590) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:27:07.551+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:27:07.554+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:27:07.554+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:27:07.569+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:27:07.599+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:27:07.599+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:27:07.613+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:27:07.613+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:27:07.643+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.109 seconds
+[2026-04-23T17:28:07.134+0400] {processor.py:186} INFO - Started process (PID=130989) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:28:07.142+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:28:07.147+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:28:07.146+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:28:07.162+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:28:07.184+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:28:07.184+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:28:07.191+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:28:07.190+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:28:07.204+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.079 seconds
+[2026-04-23T17:29:06.703+0400] {processor.py:186} INFO - Started process (PID=131386) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:29:06.711+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:29:06.714+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:29:06.713+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:29:06.729+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:29:06.760+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:29:06.759+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:29:06.774+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:29:06.774+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:29:06.804+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.110 seconds
+[2026-04-23T17:30:06.908+0400] {processor.py:186} INFO - Started process (PID=131783) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:30:06.915+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:30:06.916+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:30:06.916+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:30:06.925+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:30:06.943+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:30:06.943+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:30:06.952+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:30:06.952+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:30:06.968+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.065 seconds
+[2026-04-23T17:31:05.425+0400] {processor.py:186} INFO - Started process (PID=132178) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:31:05.431+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:31:05.435+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:31:05.434+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:31:05.450+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:31:05.479+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:31:05.479+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:31:05.490+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:31:05.490+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:31:05.509+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.091 seconds
+[2026-04-23T17:32:02.661+0400] {processor.py:186} INFO - Started process (PID=132568) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:32:02.663+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:32:02.666+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:32:02.666+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:32:02.683+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:32:02.702+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:32:02.702+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:32:02.708+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:32:02.708+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:32:02.725+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.074 seconds
+[2026-04-23T17:33:02.610+0400] {processor.py:186} INFO - Started process (PID=132993) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:33:02.618+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:33:02.622+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:33:02.621+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:33:02.642+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:33:02.668+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:33:02.668+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:33:02.686+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:33:02.686+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:33:02.710+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.107 seconds
+[2026-04-23T17:33:56.800+0400] {processor.py:186} INFO - Started process (PID=133353) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:33:56.808+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:33:56.812+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:33:56.812+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:33:56.833+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:33:56.854+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:33:56.854+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:33:56.860+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:33:56.860+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:33:56.874+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.082 seconds
+[2026-04-23T17:34:51.872+0400] {processor.py:186} INFO - Started process (PID=133720) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:34:51.880+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:34:51.884+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:34:51.884+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:34:51.904+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:34:51.931+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:34:51.931+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:34:51.944+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:34:51.944+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:34:51.968+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.104 seconds
+[2026-04-23T17:35:47.806+0400] {processor.py:186} INFO - Started process (PID=134094) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:35:47.814+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:35:47.817+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:35:47.817+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:35:47.832+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:35:47.849+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:35:47.849+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:35:47.855+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:35:47.855+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:35:47.869+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.070 seconds
+[2026-04-23T17:36:43.897+0400] {processor.py:186} INFO - Started process (PID=134466) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:36:43.906+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:36:43.909+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:36:43.908+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:36:43.923+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:36:43.953+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:36:43.953+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:36:43.967+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:36:43.967+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:36:43.992+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.102 seconds
+[2026-04-23T17:37:45.189+0400] {processor.py:186} INFO - Started process (PID=134904) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:37:45.198+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-23T17:37:45.201+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:37:45.201+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:37:45.217+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-23T17:37:45.246+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:37:45.246+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:37:45.258+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:37:45.258+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-23T17:37:45.284+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.103 seconds
+[2026-04-24T01:36:26.035+0400] {processor.py:186} INFO - Started process (PID=135436) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-24T01:36:26.048+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-24T01:36:26.051+0400] {logging_mixin.py:190} INFO - [2026-04-24T01:36:26.051+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-24T01:36:26.073+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-24T01:36:26.120+0400] {logging_mixin.py:190} INFO - [2026-04-24T01:36:26.119+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-24T01:36:26.145+0400] {logging_mixin.py:190} INFO - [2026-04-24T01:36:26.145+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-24T01:36:26.188+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.216 seconds
+[2026-04-24T02:12:00.706+0400] {processor.py:186} INFO - Started process (PID=135536) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-24T02:12:00.708+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-04-24T02:12:00.711+0400] {logging_mixin.py:190} INFO - [2026-04-24T02:12:00.711+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-24T02:12:00.724+0400] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-04-24T02:12:00.752+0400] {logging_mixin.py:190} INFO - [2026-04-24T02:12:00.752+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-24T02:12:00.766+0400] {logging_mixin.py:190} INFO - [2026-04-24T02:12:00.766+0400] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-04-24T02:12:00.795+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.095 seconds

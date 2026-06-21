@@ -1,0 +1,701 @@
+[2026-04-23T16:15:07.392+0400] {processor.py:186} INFO - Started process (PID=101439) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:15:07.393+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:15:07.396+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:07.395+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:15:07.430+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:15:07.586+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:07.585+0400] {override.py:1912} INFO - Created Permission View: can edit on DAG:tutorial
+[2026-04-23T16:15:07.595+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:07.595+0400] {override.py:1912} INFO - Created Permission View: can read on DAG:tutorial
+[2026-04-23T16:15:07.603+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:07.602+0400] {override.py:1912} INFO - Created Permission View: can delete on DAG:tutorial
+[2026-04-23T16:15:07.616+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:07.616+0400] {override.py:1912} INFO - Created Permission View: can create on DAG Run:tutorial
+[2026-04-23T16:15:07.624+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:07.624+0400] {override.py:1912} INFO - Created Permission View: menu access on DAG Run:tutorial
+[2026-04-23T16:15:07.632+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:07.631+0400] {override.py:1912} INFO - Created Permission View: can read on DAG Run:tutorial
+[2026-04-23T16:15:07.640+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:07.639+0400] {override.py:1912} INFO - Created Permission View: can delete on DAG Run:tutorial
+[2026-04-23T16:15:07.640+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:07.640+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:15:07.649+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:07.647+0400] {dag.py:3262} INFO - Creating ORM DAG for tutorial
+[2026-04-23T16:15:07.656+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:15:07.656+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:15:07.674+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.289 seconds
+[2026-04-23T16:16:16.753+0400] {processor.py:186} INFO - Started process (PID=102027) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:16:16.764+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:16:16.768+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:16:16.767+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:16:16.781+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:16:16.802+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:16:16.802+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:16:16.818+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:16:16.818+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:16:16.835+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.090 seconds
+[2026-04-23T16:16:51.527+0400] {processor.py:186} INFO - Started process (PID=102255) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:16:51.530+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:16:51.533+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:16:51.532+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:16:51.547+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:16:51.571+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:16:51.571+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:16:51.587+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:16:51.587+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:16:51.601+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.085 seconds
+[2026-04-23T16:17:52.127+0400] {processor.py:186} INFO - Started process (PID=102659) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:17:52.134+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:17:52.135+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:17:52.135+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:17:52.141+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:17:52.151+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:17:52.151+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:17:52.162+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:17:52.162+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:17:52.185+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.063 seconds
+[2026-04-23T16:18:24.114+0400] {processor.py:186} INFO - Started process (PID=102871) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:18:24.122+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:18:24.126+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:18:24.125+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:18:24.138+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:18:24.156+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:18:24.156+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:18:24.181+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:18:24.181+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:18:24.214+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.110 seconds
+[2026-04-23T16:19:22.589+0400] {processor.py:186} INFO - Started process (PID=103254) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:19:22.598+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:19:22.602+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:19:22.601+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:19:22.614+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:19:22.635+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:19:22.635+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:19:22.659+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:19:22.659+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:19:22.679+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.099 seconds
+[2026-04-23T16:20:25.512+0400] {processor.py:186} INFO - Started process (PID=103696) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:20:25.515+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:20:25.519+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:20:25.518+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:20:25.531+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:20:25.552+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:20:25.552+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:20:25.574+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:20:25.574+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:20:25.596+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.092 seconds
+[2026-04-23T16:21:22.901+0400] {processor.py:186} INFO - Started process (PID=104081) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:21:22.909+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:21:22.913+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:21:22.912+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:21:22.926+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:21:22.948+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:21:22.947+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:21:22.971+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:21:22.969+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:21:22.991+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.098 seconds
+[2026-04-23T16:22:21.596+0400] {processor.py:186} INFO - Started process (PID=104476) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:22:21.606+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:22:21.610+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:22:21.609+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:22:21.622+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:22:21.638+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:22:21.638+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:22:21.650+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:22:21.650+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:22:21.666+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.077 seconds
+[2026-04-23T16:23:22.548+0400] {processor.py:186} INFO - Started process (PID=104874) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:23:22.557+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:23:22.560+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:23:22.560+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:23:22.570+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:23:22.588+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:23:22.587+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:23:22.610+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:23:22.609+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:23:22.635+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.095 seconds
+[2026-04-23T16:23:54.097+0400] {processor.py:186} INFO - Started process (PID=105087) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:23:54.105+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:23:54.109+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:23:54.108+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:23:54.121+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:23:54.141+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:23:54.141+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:23:54.166+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:23:54.165+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:23:54.194+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.105 seconds
+[2026-04-23T16:24:49.552+0400] {processor.py:186} INFO - Started process (PID=105456) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:24:49.560+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:24:49.564+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:24:49.563+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:24:49.576+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:24:49.597+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:24:49.597+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:24:49.622+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:24:49.622+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:24:49.650+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.106 seconds
+[2026-04-23T16:25:48.334+0400] {processor.py:186} INFO - Started process (PID=105871) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:25:48.343+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:25:48.346+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:25:48.346+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:25:48.358+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:25:48.379+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:25:48.379+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:25:48.405+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:25:48.404+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:25:48.432+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.106 seconds
+[2026-04-23T16:26:50.651+0400] {processor.py:186} INFO - Started process (PID=106283) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:26:50.660+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:26:50.663+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:26:50.663+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:26:50.677+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:26:50.702+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:26:50.701+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:26:50.732+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:26:50.732+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:26:50.762+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.120 seconds
+[2026-04-23T16:27:48.397+0400] {processor.py:186} INFO - Started process (PID=106668) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:27:48.406+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:27:48.410+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:27:48.409+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:27:48.421+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:27:48.441+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:27:48.441+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:27:48.467+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:27:48.467+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:27:48.494+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.104 seconds
+[2026-04-23T16:28:47.066+0400] {processor.py:186} INFO - Started process (PID=107067) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:28:47.075+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:28:47.079+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:28:47.078+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:28:47.091+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:28:47.111+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:28:47.110+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:28:47.136+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:28:47.136+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:28:47.167+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.110 seconds
+[2026-04-23T16:29:48.649+0400] {processor.py:186} INFO - Started process (PID=107478) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:29:48.657+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:29:48.661+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:29:48.660+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:29:48.674+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:29:48.696+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:29:48.695+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:29:48.712+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:29:48.712+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:29:48.728+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.087 seconds
+[2026-04-23T16:30:20.449+0400] {processor.py:186} INFO - Started process (PID=107678) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:30:20.452+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:30:20.455+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:30:20.454+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:30:20.467+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:30:20.487+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:30:20.486+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:30:20.510+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:30:20.510+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:30:20.539+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.098 seconds
+[2026-04-23T16:31:20.409+0400] {processor.py:186} INFO - Started process (PID=108103) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:31:20.417+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:31:20.421+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:31:20.420+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:31:20.433+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:31:20.452+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:31:20.452+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:31:20.464+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:31:20.464+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:31:20.479+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.079 seconds
+[2026-04-23T16:32:16.773+0400] {processor.py:186} INFO - Started process (PID=108479) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:32:16.781+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:32:16.785+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:32:16.785+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:32:16.797+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:32:16.817+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:32:16.816+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:32:16.831+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:32:16.831+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:32:16.846+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.081 seconds
+[2026-04-23T16:33:17.874+0400] {processor.py:186} INFO - Started process (PID=108889) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:33:17.882+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:33:17.885+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:33:17.885+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:33:17.895+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:33:17.909+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:33:17.909+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:33:17.920+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:33:17.920+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:33:17.935+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.069 seconds
+[2026-04-23T16:34:15.028+0400] {processor.py:186} INFO - Started process (PID=109273) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:34:15.036+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:34:15.040+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:34:15.039+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:34:15.052+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:34:15.072+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:34:15.072+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:34:15.089+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:34:15.088+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:34:15.103+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.082 seconds
+[2026-04-23T16:35:13.747+0400] {processor.py:186} INFO - Started process (PID=109658) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:35:13.750+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:35:13.753+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:35:13.753+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:35:13.765+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:35:13.783+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:35:13.783+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:35:13.796+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:35:13.796+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:35:13.812+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.073 seconds
+[2026-04-23T16:36:16.278+0400] {processor.py:186} INFO - Started process (PID=110101) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:36:16.287+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:36:16.290+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:36:16.290+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:36:16.304+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:36:16.321+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:36:16.321+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:36:16.333+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:36:16.333+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:36:16.351+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.080 seconds
+[2026-04-23T16:37:17.231+0400] {processor.py:186} INFO - Started process (PID=110498) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:37:17.240+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:37:17.243+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:37:17.243+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:37:17.255+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:37:17.274+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:37:17.274+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:37:17.300+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:37:17.300+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:37:17.325+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.102 seconds
+[2026-04-23T16:38:13.635+0400] {processor.py:186} INFO - Started process (PID=110872) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:38:13.644+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:38:13.648+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:38:13.648+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:38:13.666+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:38:13.692+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:38:13.692+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:38:13.709+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:38:13.708+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:38:13.723+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.096 seconds
+[2026-04-23T16:39:10.394+0400] {processor.py:186} INFO - Started process (PID=111257) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:39:10.398+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:39:10.401+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:39:10.401+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:39:10.412+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:39:10.433+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:39:10.432+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:39:10.453+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:39:10.453+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:39:10.472+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.086 seconds
+[2026-04-23T16:39:42.181+0400] {processor.py:186} INFO - Started process (PID=111470) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:39:42.190+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:39:42.193+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:39:42.193+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:39:42.205+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:39:42.225+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:39:42.225+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:39:42.249+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:39:42.248+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:39:42.274+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.101 seconds
+[2026-04-23T16:40:42.059+0400] {processor.py:186} INFO - Started process (PID=111865) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:40:42.067+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:40:42.070+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:40:42.069+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:40:42.082+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:40:42.097+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:40:42.097+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:40:42.108+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:40:42.108+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:40:42.122+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.072 seconds
+[2026-04-23T16:41:41.473+0400] {processor.py:186} INFO - Started process (PID=112281) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:41:41.482+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:41:41.486+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:41:41.485+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:41:41.498+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:41:41.516+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:41:41.516+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:41:41.538+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:41:41.538+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:41:41.562+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.097 seconds
+[2026-04-23T16:42:13.530+0400] {processor.py:186} INFO - Started process (PID=112494) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:42:13.539+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:42:13.544+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:42:13.543+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:42:13.557+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:42:13.574+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:42:13.574+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:42:13.587+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:42:13.587+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:42:13.601+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.078 seconds
+[2026-04-23T16:43:14.553+0400] {processor.py:186} INFO - Started process (PID=112913) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:43:14.562+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:43:14.567+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:43:14.565+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:43:14.577+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:43:14.597+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:43:14.596+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:43:14.608+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:43:14.608+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:43:14.633+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.087 seconds
+[2026-04-23T16:44:12.583+0400] {processor.py:186} INFO - Started process (PID=113298) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:44:12.585+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:44:12.587+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:44:12.586+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:44:12.592+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:44:12.603+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:44:12.603+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:44:12.613+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:44:12.613+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:44:12.632+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.052 seconds
+[2026-04-23T16:45:11.075+0400] {processor.py:186} INFO - Started process (PID=113682) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:45:11.084+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:45:11.087+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:45:11.087+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:45:11.099+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:45:11.117+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:45:11.117+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:45:11.130+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:45:11.130+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:45:11.145+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.078 seconds
+[2026-04-23T16:46:10.073+0400] {processor.py:186} INFO - Started process (PID=114108) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:46:10.081+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:46:10.084+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:46:10.084+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:46:10.094+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:46:10.113+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:46:10.112+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:46:10.134+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:46:10.134+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:46:10.155+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.089 seconds
+[2026-04-23T16:47:05.446+0400] {processor.py:186} INFO - Started process (PID=114476) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:47:05.454+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:47:05.458+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:47:05.458+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:47:05.470+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:47:05.490+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:47:05.489+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:47:05.513+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:47:05.512+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:47:05.541+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.103 seconds
+[2026-04-23T16:48:04.044+0400] {processor.py:186} INFO - Started process (PID=114862) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:48:04.046+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:48:04.049+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:48:04.048+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:48:04.060+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:48:04.079+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:48:04.079+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:48:04.102+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:48:04.102+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:48:04.135+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.099 seconds
+[2026-04-23T16:48:35.803+0400] {processor.py:186} INFO - Started process (PID=115074) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:48:35.811+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:48:35.815+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:48:35.814+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:48:35.826+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:48:35.843+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:48:35.843+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:48:35.857+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:48:35.857+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:48:35.871+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.076 seconds
+[2026-04-23T16:49:07.662+0400] {processor.py:186} INFO - Started process (PID=115285) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:49:07.670+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:49:07.674+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:49:07.673+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:49:07.685+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:49:07.703+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:49:07.702+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:49:07.716+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:49:07.716+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:49:07.730+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.076 seconds
+[2026-04-23T16:49:39.592+0400] {processor.py:186} INFO - Started process (PID=115489) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:49:39.600+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:49:39.603+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:49:39.602+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:49:39.618+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:49:39.638+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:49:39.637+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:49:39.652+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:49:39.652+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:49:39.668+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.083 seconds
+[2026-04-23T16:50:35.390+0400] {processor.py:186} INFO - Started process (PID=115858) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:50:35.399+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:50:35.403+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:50:35.402+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:50:35.415+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:50:35.434+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:50:35.434+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:50:35.448+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:50:35.448+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:50:35.463+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.081 seconds
+[2026-04-23T16:51:34.806+0400] {processor.py:186} INFO - Started process (PID=116282) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:51:34.814+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:51:34.817+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:51:34.816+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:51:34.829+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:51:34.849+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:51:34.849+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:51:34.867+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:51:34.867+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:51:34.883+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.085 seconds
+[2026-04-23T16:52:33.505+0400] {processor.py:186} INFO - Started process (PID=116676) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:52:33.513+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:52:33.516+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:52:33.515+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:52:33.524+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:52:33.534+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:52:33.534+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:52:33.543+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:52:33.543+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:52:33.557+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.062 seconds
+[2026-04-23T16:53:04.329+0400] {processor.py:186} INFO - Started process (PID=116877) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:53:04.337+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:53:04.341+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:53:04.341+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:53:04.354+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:53:04.373+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:53:04.373+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:53:04.396+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:53:04.396+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:53:04.424+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.102 seconds
+[2026-04-23T16:54:01.500+0400] {processor.py:186} INFO - Started process (PID=117251) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:54:01.510+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:54:01.514+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:54:01.513+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:54:01.527+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:54:01.557+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:54:01.557+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:54:01.575+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:54:01.575+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:54:01.590+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.098 seconds
+[2026-04-23T16:54:58.175+0400] {processor.py:186} INFO - Started process (PID=117633) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:54:58.183+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:54:58.187+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:54:58.186+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:54:58.198+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:54:58.217+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:54:58.217+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:54:58.230+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:54:58.230+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:54:58.247+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.079 seconds
+[2026-04-23T16:55:58.519+0400] {processor.py:186} INFO - Started process (PID=118031) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:55:58.520+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:55:58.523+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:55:58.523+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:55:58.534+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:55:58.553+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:55:58.553+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:55:58.576+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:55:58.575+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:55:58.606+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.095 seconds
+[2026-04-23T16:56:55.725+0400] {processor.py:186} INFO - Started process (PID=118444) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:56:55.728+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:56:55.731+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:56:55.730+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:56:55.742+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:56:55.761+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:56:55.760+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:56:55.783+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:56:55.783+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:56:55.812+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.095 seconds
+[2026-04-23T16:57:53.089+0400] {processor.py:186} INFO - Started process (PID=118818) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:57:53.097+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:57:53.102+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:57:53.100+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:57:53.113+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:57:53.132+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:57:53.132+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:57:53.155+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:57:53.155+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:57:53.187+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.103 seconds
+[2026-04-23T16:58:52.486+0400] {processor.py:186} INFO - Started process (PID=119214) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:58:52.495+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:58:52.499+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:58:52.499+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:58:52.510+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:58:52.528+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:58:52.528+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:58:52.540+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:58:52.540+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:58:52.552+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.074 seconds
+[2026-04-23T16:59:49.050+0400] {processor.py:186} INFO - Started process (PID=119586) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:59:49.058+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T16:59:49.062+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:59:49.062+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:59:49.074+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T16:59:49.092+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:59:49.092+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T16:59:49.105+0400] {logging_mixin.py:190} INFO - [2026-04-23T16:59:49.105+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T16:59:49.119+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.076 seconds
+[2026-04-23T17:00:19.709+0400] {processor.py:186} INFO - Started process (PID=119784) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:00:19.718+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:00:19.722+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:00:19.722+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:00:19.735+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:00:19.753+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:00:19.752+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:00:19.766+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:00:19.766+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:00:19.780+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.078 seconds
+[2026-04-23T17:01:19.733+0400] {processor.py:186} INFO - Started process (PID=120210) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:01:19.742+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:01:19.747+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:01:19.746+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:01:19.760+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:01:19.779+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:01:19.779+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:01:19.792+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:01:19.792+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:01:19.806+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.082 seconds
+[2026-04-23T17:01:51.508+0400] {processor.py:186} INFO - Started process (PID=120424) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:01:51.517+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:01:51.521+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:01:51.520+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:01:51.533+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:01:51.542+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:01:51.542+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:01:51.552+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:01:51.552+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:01:51.578+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.077 seconds
+[2026-04-23T17:02:50.224+0400] {processor.py:186} INFO - Started process (PID=120807) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:02:50.233+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:02:50.237+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:02:50.236+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:02:50.248+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:02:50.268+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:02:50.268+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:02:50.279+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:02:50.279+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:02:50.294+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.078 seconds
+[2026-04-23T17:03:48.751+0400] {processor.py:186} INFO - Started process (PID=121215) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:03:48.759+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:03:48.763+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:03:48.763+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:03:48.775+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:03:48.795+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:03:48.794+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:03:48.818+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:03:48.818+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:03:48.848+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.105 seconds
+[2026-04-23T17:04:20.420+0400] {processor.py:186} INFO - Started process (PID=121413) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:04:20.428+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:04:20.432+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:04:20.432+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:04:20.439+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:04:20.447+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:04:20.447+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:04:20.457+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:04:20.457+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:04:20.480+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.068 seconds
+[2026-04-23T17:05:19.493+0400] {processor.py:186} INFO - Started process (PID=121814) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:05:19.501+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:05:19.505+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:05:19.504+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:05:19.516+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:05:19.536+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:05:19.536+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:05:19.675+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:05:19.675+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:05:19.708+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.223 seconds
+[2026-04-23T17:06:18.884+0400] {processor.py:186} INFO - Started process (PID=122199) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:06:18.892+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:06:18.895+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:06:18.894+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:06:18.903+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:06:18.913+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:06:18.913+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:06:18.923+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:06:18.923+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:06:19.010+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.134 seconds
+[2026-04-23T17:06:50.864+0400] {processor.py:186} INFO - Started process (PID=122437) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:06:50.875+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:06:50.879+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:06:50.878+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:06:50.890+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:06:50.910+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:06:50.910+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:06:50.932+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:06:50.932+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:06:50.959+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.103 seconds
+[2026-04-23T17:07:51.691+0400] {processor.py:186} INFO - Started process (PID=122835) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:07:51.700+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:07:51.704+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:07:51.703+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:07:51.716+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:07:51.734+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:07:51.733+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:07:51.844+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:07:51.843+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:07:51.867+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.183 seconds
+[2026-04-23T17:08:24.645+0400] {processor.py:186} INFO - Started process (PID=123053) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:08:24.653+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:08:24.656+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:08:24.655+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:08:24.664+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:08:24.675+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:08:24.674+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:08:24.685+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:08:24.685+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:08:24.700+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.064 seconds
+[2026-04-23T17:08:57.056+0400] {processor.py:186} INFO - Started process (PID=123273) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:08:57.057+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:08:57.060+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:08:57.060+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:08:57.072+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:08:57.091+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:08:57.090+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:08:57.205+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:08:57.205+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:08:57.243+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.195 seconds
+[2026-04-23T17:09:30.328+0400] {processor.py:186} INFO - Started process (PID=123489) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:09:30.336+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:09:30.340+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:09:30.339+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:09:30.351+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:09:30.370+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:09:30.370+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:09:30.394+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:09:30.394+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:09:30.426+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.105 seconds
+[2026-04-23T17:10:03.761+0400] {processor.py:186} INFO - Started process (PID=123712) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:10:03.770+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:10:03.774+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:10:03.773+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:10:03.786+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:10:03.803+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:10:03.803+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:10:03.889+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:10:03.889+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:10:03.914+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.160 seconds
+[2026-04-23T17:10:39.801+0400] {processor.py:186} INFO - Started process (PID=123949) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:10:39.810+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:10:39.814+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:10:39.813+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:10:39.825+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:10:39.844+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:10:39.843+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:10:39.869+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:10:39.869+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:10:39.897+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.103 seconds
+[2026-04-23T17:11:15.959+0400] {processor.py:186} INFO - Started process (PID=124175) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:11:15.967+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:11:15.971+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:11:15.970+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:11:15.982+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:11:16.001+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:11:16.001+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:11:16.133+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:11:16.133+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:11:16.162+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.211 seconds
+[2026-04-23T17:11:51.123+0400] {processor.py:186} INFO - Started process (PID=124441) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:11:51.124+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:11:51.125+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:11:51.125+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:11:51.222+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:11:51.228+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:11:51.228+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:11:51.236+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:11:51.236+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:11:51.254+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.136 seconds
+[2026-04-23T17:12:23.395+0400] {processor.py:186} INFO - Started process (PID=124654) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:12:23.398+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:12:23.402+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:12:23.401+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:12:23.414+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:12:23.429+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:12:23.429+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:12:23.440+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:12:23.440+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:12:23.456+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.070 seconds
+[2026-04-23T17:13:21.636+0400] {processor.py:186} INFO - Started process (PID=125039) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:13:21.645+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:13:21.651+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:13:21.650+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:13:21.663+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:13:21.680+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:13:21.680+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:13:21.693+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:13:21.693+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:13:21.707+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.078 seconds
+[2026-04-23T17:14:19.628+0400] {processor.py:186} INFO - Started process (PID=125423) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:14:19.636+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:14:19.640+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:14:19.640+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:14:19.651+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:14:19.669+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:14:19.668+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:14:19.681+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:14:19.681+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:14:19.695+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.074 seconds
+[2026-04-23T17:15:18.148+0400] {processor.py:186} INFO - Started process (PID=125806) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:15:18.157+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:15:18.161+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:15:18.160+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:15:18.173+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:15:18.190+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:15:18.189+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:15:18.201+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:15:18.201+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:15:18.216+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.076 seconds
+[2026-04-23T17:16:17.138+0400] {processor.py:186} INFO - Started process (PID=126205) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:16:17.146+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:16:17.150+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:16:17.150+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:16:17.162+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:16:17.181+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:16:17.181+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:16:17.193+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:16:17.193+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:16:17.208+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.077 seconds
+[2026-04-23T17:16:48.401+0400] {processor.py:186} INFO - Started process (PID=126431) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:16:48.410+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:16:48.414+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:16:48.413+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:16:48.425+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:16:48.444+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:16:48.444+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:16:48.458+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:16:48.457+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:16:48.476+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.082 seconds
+[2026-04-23T17:17:46.799+0400] {processor.py:186} INFO - Started process (PID=126819) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:17:46.802+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:17:46.804+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:17:46.804+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:17:46.816+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:17:46.835+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:17:46.835+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:17:46.858+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:17:46.858+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:17:46.884+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.092 seconds
+[2026-04-23T17:18:45.081+0400] {processor.py:186} INFO - Started process (PID=127214) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:18:45.089+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:18:45.094+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:18:45.093+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:18:45.106+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:18:45.125+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:18:45.125+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:18:45.143+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:18:45.143+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:18:45.159+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.086 seconds
+[2026-04-23T17:19:47.716+0400] {processor.py:186} INFO - Started process (PID=127624) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:19:47.724+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:19:47.728+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:19:47.727+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:19:47.741+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:19:47.761+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:19:47.761+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:19:47.785+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:19:47.785+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:19:47.815+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.107 seconds
+[2026-04-23T17:20:45.915+0400] {processor.py:186} INFO - Started process (PID=128012) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:20:45.923+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:20:45.927+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:20:45.927+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:20:45.939+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:20:45.957+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:20:45.956+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:20:45.969+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:20:45.969+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:20:45.984+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.077 seconds
+[2026-04-23T17:21:47.979+0400] {processor.py:186} INFO - Started process (PID=128417) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:21:47.987+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:21:47.989+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:21:47.988+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:21:47.996+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:21:48.006+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:21:48.006+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:21:48.023+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:21:48.023+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:21:48.053+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.080 seconds
+[2026-04-23T17:22:46.232+0400] {processor.py:186} INFO - Started process (PID=128826) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:22:46.235+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:22:46.237+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:22:46.237+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:22:46.246+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:22:46.257+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:22:46.257+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:22:46.269+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:22:46.269+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:22:46.284+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.062 seconds
+[2026-04-23T17:23:43.403+0400] {processor.py:186} INFO - Started process (PID=129203) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:23:43.411+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:23:43.415+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:23:43.414+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:23:43.426+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:23:43.446+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:23:43.445+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:23:43.468+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:23:43.468+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:23:43.497+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.102 seconds
+[2026-04-23T17:24:14.981+0400] {processor.py:186} INFO - Started process (PID=129426) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:24:14.990+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:24:14.994+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:24:14.993+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:24:15.005+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:24:15.023+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:24:15.023+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:24:15.041+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:24:15.041+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:24:15.061+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.087 seconds
+[2026-04-23T17:25:13.814+0400] {processor.py:186} INFO - Started process (PID=129811) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:25:13.823+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:25:13.828+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:25:13.827+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:25:13.841+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:25:13.860+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:25:13.860+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:25:13.881+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:25:13.881+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:25:13.911+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.106 seconds
+[2026-04-23T17:25:46.907+0400] {processor.py:186} INFO - Started process (PID=130023) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:25:46.916+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:25:46.918+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:25:46.917+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:25:46.925+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:25:46.935+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:25:46.935+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:25:46.950+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:25:46.950+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:25:46.970+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.068 seconds
+[2026-04-23T17:26:19.742+0400] {processor.py:186} INFO - Started process (PID=130250) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:26:19.751+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:26:19.755+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:26:19.754+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:26:19.766+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:26:19.785+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:26:19.785+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:26:19.799+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:26:19.799+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:26:19.813+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.080 seconds
+[2026-04-23T17:27:17.766+0400] {processor.py:186} INFO - Started process (PID=130660) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:27:17.774+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:27:17.778+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:27:17.778+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:27:17.790+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:27:17.809+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:27:17.809+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:27:17.833+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:27:17.833+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:27:17.862+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.104 seconds
+[2026-04-23T17:28:17.123+0400] {processor.py:186} INFO - Started process (PID=131061) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:28:17.134+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:28:17.138+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:28:17.137+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:28:17.150+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:28:17.169+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:28:17.169+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:28:17.192+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:28:17.192+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:28:17.212+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.097 seconds
+[2026-04-23T17:29:19.075+0400] {processor.py:186} INFO - Started process (PID=131469) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:29:19.083+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:29:19.086+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:29:19.086+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:29:19.099+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:29:19.118+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:29:19.118+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:29:19.127+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:29:19.127+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:29:19.152+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.084 seconds
+[2026-04-23T17:30:18.214+0400] {processor.py:186} INFO - Started process (PID=131866) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:30:18.223+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:30:18.227+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:30:18.226+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:30:18.239+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:30:18.257+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:30:18.257+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:30:18.270+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:30:18.270+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:30:18.284+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.076 seconds
+[2026-04-23T17:31:15.768+0400] {processor.py:186} INFO - Started process (PID=132249) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:31:15.776+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:31:15.780+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:31:15.780+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:31:15.792+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:31:15.818+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:31:15.817+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:31:15.845+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:31:15.844+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:31:15.863+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.103 seconds
+[2026-04-23T17:32:13.068+0400] {processor.py:186} INFO - Started process (PID=132666) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:32:13.077+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:32:13.081+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:32:13.080+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:32:13.092+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:32:13.112+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:32:13.111+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:32:13.127+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:32:13.127+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:32:13.143+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.082 seconds
+[2026-04-23T17:33:11.284+0400] {processor.py:186} INFO - Started process (PID=133051) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:33:11.292+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:33:11.296+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:33:11.295+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:33:11.308+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:33:11.327+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:33:11.327+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:33:11.351+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:33:11.351+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:33:11.378+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.102 seconds
+[2026-04-23T17:34:04.186+0400] {processor.py:186} INFO - Started process (PID=133395) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:34:04.195+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:34:04.199+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:34:04.198+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:34:04.210+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:34:04.229+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:34:04.229+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:34:04.243+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:34:04.243+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:34:04.258+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.080 seconds
+[2026-04-23T17:35:01.055+0400] {processor.py:186} INFO - Started process (PID=133777) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:35:01.063+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:35:01.068+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:35:01.067+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:35:01.083+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:35:01.102+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:35:01.102+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:35:01.121+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:35:01.121+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:35:01.138+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.092 seconds
+[2026-04-23T17:35:55.494+0400] {processor.py:186} INFO - Started process (PID=134140) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:35:55.503+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:35:55.507+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:35:55.506+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:35:55.518+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:35:55.537+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:35:55.537+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:35:55.551+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:35:55.551+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:35:55.566+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.080 seconds
+[2026-04-23T17:36:55.298+0400] {processor.py:186} INFO - Started process (PID=134538) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:36:55.307+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:36:55.311+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:36:55.310+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:36:55.322+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:36:55.341+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:36:55.341+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:36:55.364+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:36:55.364+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:36:55.390+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.100 seconds
+[2026-04-23T17:37:56.536+0400] {processor.py:186} INFO - Started process (PID=134975) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:37:56.544+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-23T17:37:56.549+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:37:56.548+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:37:56.560+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-23T17:37:56.577+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:37:56.577+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-23T17:37:56.590+0400] {logging_mixin.py:190} INFO - [2026-04-23T17:37:56.590+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-23T17:37:56.605+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.076 seconds
+[2026-04-24T02:11:13.541+0400] {processor.py:186} INFO - Started process (PID=135448) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-24T02:11:13.552+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-24T02:11:13.555+0400] {logging_mixin.py:190} INFO - [2026-04-24T02:11:13.555+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-24T02:11:13.578+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-24T02:11:13.617+0400] {logging_mixin.py:190} INFO - [2026-04-24T02:11:13.616+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-24T02:11:13.677+0400] {logging_mixin.py:190} INFO - [2026-04-24T02:11:13.676+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-24T02:11:13.739+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.216 seconds
+[2026-04-24T02:12:18.700+0400] {processor.py:186} INFO - Started process (PID=135568) to work on /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-24T02:12:18.702+0400] {processor.py:914} INFO - Processing file /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-04-24T02:12:18.715+0400] {logging_mixin.py:190} INFO - [2026-04-24T02:12:18.714+0400] {dagbag.py:588} INFO - Filling up the DagBag from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-24T02:12:18.761+0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-04-24T02:12:18.841+0400] {logging_mixin.py:190} INFO - [2026-04-24T02:12:18.841+0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-04-24T02:12:18.935+0400] {logging_mixin.py:190} INFO - [2026-04-24T02:12:18.935+0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2026-04-22 00:00:00+00:00, run_after=2026-04-23 00:00:00+00:00
+[2026-04-24T02:12:19.012+0400] {processor.py:208} INFO - Processing /home/developer/shoptrack-pipeline/.venv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.342 seconds
