@@ -1,103 +1,148 @@
-# ShopTrack Airflow Pipeline
+# ShopTrack Data Pipeline
 
-ShopTrack is a small Apache Airflow pipeline that ingests branch sales CSV files, validates and cleans the data, combines branch data into a daily dataset, and loads a daily branch summary into PostgreSQL.
+ShopTrack is an Apache Airflow ETL pipeline that validates multi-branch sales
+files, transforms transaction data into daily revenue metrics, and idempotently
+loads the results into PostgreSQL.
 
-## Pipeline
+It demonstrates practical data-engineering concerns: orchestration, data-quality
+checks, deterministic sample data, environment-based configuration, XCom task
+coordination, aggregation, and conflict-safe warehouse loading.
 
-The DAG is defined in `dags/shoptrack_pipeline.py`.
+## Pipeline at a glance
 
-Task order:
-
-```text
-ingest_files -> validate_data -> combine_and_clean -> load_to_database
+```mermaid
+flowchart LR
+    A["Branch CSV files"] --> B["Ingest"]
+    B --> C["Validate"]
+    C --> D["Transform"]
+    D --> E[("PostgreSQL")]
 ```
 
-What each task does:
+| Stage | Responsibility |
+| --- | --- |
+| Ingest | Verifies that the North, South, and West branch files exist and records their paths in XCom. |
+| Validate | Removes rows with null quantities, negative prices, or duplicate transaction IDs. |
+| Transform | Combines clean files, derives branch names, calculates transaction revenue, and checks the final dataset. |
+| Load | Aggregates daily branch revenue and transaction counts, then upserts the summary into PostgreSQL. |
 
-- `ingest_files`: checks that the expected branch CSV files exist in `data/landing`.
-- `validate_data`: removes rows with null quantity, negative unit price, or duplicate transaction IDs.
-- `combine_and_clean`: combines cleaned files, assigns branch names, calculates revenue, and writes a combined CSV.
-- `load_to_database`: aggregates sales by branch and upserts rows into the `daily_sales_summary` PostgreSQL table.
+The load is repeatable. The target table uses `(summary_date, branch)` as its
+primary key, and `ON CONFLICT` updates an existing daily summary instead of
+inserting a duplicate.
+
+## Technology stack
+
+| Technology | Version | Purpose |
+| --- | --- | --- |
+| Python | 3.12 | Pipeline and data-processing runtime |
+| Apache Airflow | 2.10.5 | DAG scheduling and task orchestration |
+| pandas | 2.1.4 | CSV validation, transformation, and aggregation |
+| PostgreSQL | User-provided local instance | Warehouse storage |
+| psycopg2-binary | 2.9.10 | PostgreSQL driver |
+| Faker | 30.8.2 | Deterministic synthetic sales data |
+
+Direct dependencies are pinned in `requirements.txt`. The same file references
+Airflow's official Python 3.12 constraints, which also makes the compatible
+transitive dependency set reproducible.
+
+## Project structure
+
+```text
+.
+├── dags/
+│   └── shoptrack_pipeline.py
+├── scripts/
+│   ├── airflow_env.sh
+│   └── generate_data.py
+├── shoptrack/
+│   ├── config.py
+│   └── tasks/
+│       ├── ingest.py
+│       ├── load.py
+│       ├── transform.py
+│       └── validate.py
+├── tests/
+│   ├── test_config.py
+│   └── test_pipeline_tasks.py
+├── .env.example
+├── requirements-dev.txt
+└── requirements.txt
+```
+
+Airflow configuration, logs, metadata databases, generated CSV files, local
+credentials, and virtual environments are runtime artifacts and are intentionally
+excluded from version control.
 
 ## Prerequisites
 
-Use Linux or WSL for Airflow. The existing helper script uses Linux paths and the checked-in local virtualenv should not be reused.
-
-Required services:
-
+- Linux or WSL
 - Python 3.12
 - PostgreSQL
-- Redis, only if using `CeleryExecutor`
+- Git
 
-Required Python packages:
+Redis and Celery are not required for the local portfolio setup. It uses
+Airflow's `SequentialExecutor` by default.
 
-- `apache-airflow`
-- `pandas`
-- `faker`
-- `psycopg2-binary`
-- Airflow Celery/Postgres/Redis extras if running with Celery
+## Quick start
 
-## Local Setup
-
-Create a fresh virtual environment:
+### 1. Clone and install
 
 ```bash
-python3 -m venv .venv
+git clone https://github.com/rawah-tech/shoptrack-pipeline.git
+cd shoptrack-pipeline
+
+python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
 ```
 
-Install Airflow and project dependencies. Pick an Airflow version that matches your environment and install it with the official constraints file:
+### 2. Create the PostgreSQL database
+
+Open PostgreSQL as an administrator:
 
 ```bash
-export AIRFLOW_VERSION=2.10.5
-export PYTHON_VERSION="$(python -c 'import sys; print(f"{sys.version_info.major}.{sys.version_info.minor}")')"
-export CONSTRAINT_URL="https://raw.githubusercontent.com/apache/airflow/constraints-${AIRFLOW_VERSION}/constraints-${PYTHON_VERSION}.txt"
-
-pip install "apache-airflow[celery,postgres,redis]==${AIRFLOW_VERSION}" --constraint "${CONSTRAINT_URL}"
-pip install pandas faker psycopg2-binary
+sudo -u postgres psql
 ```
 
-Set Airflow environment variables:
-
-```bash
-export AIRFLOW_HOME="$(pwd)"
-export AIRFLOW__CORE__DAGS_FOLDER="$(pwd)/dags"
-export AIRFLOW__CORE__LOAD_EXAMPLES=False
-```
-
-For CeleryExecutor, also configure PostgreSQL and Redis. `scripts/airflow_env.sh` is a local example, but update credentials before using it.
-
-## Database Setup
-
-Create one PostgreSQL database for Airflow metadata and one for the ShopTrack warehouse.
-
-Example SQL:
+Create a dedicated local role and database. Choose your own password:
 
 ```sql
-CREATE DATABASE airflow_meta;
-CREATE DATABASE shoptrack_warehouse;
-
-CREATE USER airflow_user WITH PASSWORD 'change-me';
-CREATE USER shoptrack_user WITH PASSWORD 'change-me';
-
-GRANT ALL PRIVILEGES ON DATABASE airflow_meta TO airflow_user;
-GRANT ALL PRIVILEGES ON DATABASE shoptrack_warehouse TO shoptrack_user;
+CREATE ROLE shoptrack_user WITH LOGIN PASSWORD 'choose-a-local-password';
+CREATE DATABASE shoptrack_warehouse OWNER shoptrack_user;
+\q
 ```
 
-Update database settings through environment variables, Airflow Connections, or a secrets backend. Avoid committing real credentials.
+Do not reuse a personal, shared, or production password.
 
-The current code reads warehouse settings from `shoptrack/config.py`.
+### 3. Configure the application
 
-## Generate Sample Data
+```bash
+cp .env.example .env
+```
 
-The sample data generator creates the expected landing files:
+Edit `.env` and replace the username and password placeholders with the local
+PostgreSQL values created above. Then load the environment:
+
+```bash
+source scripts/airflow_env.sh
+```
+
+The helper script:
+
+- resolves the repository path dynamically;
+- loads the untracked `.env` file;
+- activates `.venv`;
+- keeps Airflow runtime state under the ignored `.airflow/` directory;
+- disables example DAGs; and
+- selects `SequentialExecutor` for a simple local setup.
+
+### 4. Generate deterministic input data
 
 ```bash
 python scripts/generate_data.py
 ```
 
-Expected files:
+This creates:
 
 ```text
 data/landing/sales_north.csv
@@ -105,96 +150,150 @@ data/landing/sales_south.csv
 data/landing/sales_west.csv
 ```
 
-## Initialize Airflow
+The generator uses fixed random seeds, so reviewers can reproduce the same
+portfolio dataset and its intentional quality problems.
 
-Run database migrations:
+### 5. Start Airflow
+
+For a local demonstration, Airflow's standalone command initializes its metadata
+database, creates a local administrator, and starts the required components:
 
 ```bash
-airflow db migrate
+airflow standalone
 ```
 
-Create an admin user:
+The terminal prints the generated local administrator credentials. Open
+`http://localhost:8080`, sign in, and enable `shoptrack_daily_pipeline`.
+
+In a second terminal:
 
 ```bash
-airflow users create \
-  --username admin \
-  --firstname Admin \
-  --lastname User \
-  --role Admin \
-  --email admin@example.com
-```
-
-Start Airflow:
-
-```bash
-airflow webserver --port 8080
-airflow scheduler
-```
-
-If using `CeleryExecutor`, start Redis and a worker as well:
-
-```bash
-airflow celery worker
-```
-
-## Run the DAG
-
-Trigger from the UI at `http://localhost:8080`, or from the CLI:
-
-```bash
+cd shoptrack-pipeline
+source scripts/airflow_env.sh
 airflow dags trigger shoptrack_daily_pipeline
 ```
 
-For a one-off local test:
+You can also execute a bounded one-off DAG test:
 
 ```bash
 airflow dags test shoptrack_daily_pipeline 2026-05-01
 ```
 
-Successful runs write a combined CSV to:
+## Verify the result
+
+Successful runs write the transaction-level combined file to:
 
 ```text
 data/processed/combined_sales_<run_date>.csv
 ```
 
-The load task upserts summary rows into:
-
-```text
-daily_sales_summary
-```
-
-## Validation
-
-Basic syntax check:
+They also create or update `daily_sales_summary` in PostgreSQL. Query it with:
 
 ```bash
-python -m compileall dags shoptrack scripts
+PGPASSWORD="${SHOPTRACK_DB_PASSWORD}" psql \
+  --host "${SHOPTRACK_DB_HOST}" \
+  --port "${SHOPTRACK_DB_PORT}" \
+  --username "${SHOPTRACK_DB_USER}" \
+  --dbname "${SHOPTRACK_DB_NAME}" \
+  --command "SELECT * FROM daily_sales_summary ORDER BY summary_date, branch;"
 ```
 
-Airflow DAG import check:
+## Configuration
+
+Warehouse settings are read only when the load task runs. This keeps DAG parsing
+independent from database availability while still failing clearly if required
+configuration is absent.
+
+| Variable | Required | Purpose |
+| --- | --- | --- |
+| `SHOPTRACK_DB_HOST` | Yes | PostgreSQL hostname or IP address |
+| `SHOPTRACK_DB_PORT` | Yes | PostgreSQL port, validated as `1-65535` |
+| `SHOPTRACK_DB_NAME` | Yes | Target warehouse database |
+| `SHOPTRACK_DB_USER` | Yes | Dedicated application role |
+| `SHOPTRACK_DB_PASSWORD` | Yes | Application-role password |
+
+No database credential is stored in Python source code. The password is also
+excluded from the configuration object's representation to reduce accidental
+logging.
+
+## Validation and tests
+
+Run the fast unit tests without PostgreSQL or Airflow services:
 
 ```bash
-python -c "from airflow.models import DagBag; db = DagBag(dag_folder='dags', include_examples=False); print(db.import_errors)"
+python -m pip install -r requirements-dev.txt
+python -m unittest discover -s tests -v
 ```
 
-The import check should print an empty dictionary.
-
-## Git Notes
-
-Runtime files are intentionally ignored:
-
-- `.venv`
-- `logs`
-- Airflow generated config and PID files
-- local SQLite/database backups
-- generated CSV data
-- Python cache files
-
-Before pushing, review tracked files:
+Check Python syntax:
 
 ```bash
-git status --short
-git add README.md .gitignore dags shoptrack scripts
-git commit -m "Add ShopTrack Airflow pipeline"
-git push
+python -m compileall -q dags shoptrack scripts tests
 ```
+
+Run the pinned linter:
+
+```bash
+ruff check dags shoptrack scripts tests
+```
+
+After installing the pinned dependencies, verify that Airflow can parse the DAG:
+
+```bash
+airflow dags list-import-errors
+airflow dags list | grep shoptrack_daily_pipeline
+```
+
+The import-error command should report no errors.
+
+## Data-quality rules
+
+The validation and transform stages currently enforce:
+
+- all three expected branch files must exist;
+- `quantity` must not be null;
+- `unit_price` must not be negative;
+- `transaction_id` must be unique within each branch file;
+- the combined dataset must not be empty;
+- exactly three branches must be present; and
+- calculated revenue must be non-null and greater than zero.
+
+Each validation task records original, removed, and cleaned row counts so the
+reason for rejected data is visible in Airflow logs and XCom metadata.
+
+## Security and repository hygiene
+
+- PostgreSQL credentials are supplied at runtime through an ignored `.env` file.
+- `.env.example` contains variable names and replaceable local placeholders only.
+- The application uses a dedicated PostgreSQL role rather than the database
+  administrator.
+- Airflow-generated configuration, secrets, logs, PID files, SQLite metadata,
+  and generated datasets are not source artifacts and are excluded from Git.
+
+If any credential previously used in a public commit was also used elsewhere,
+rotate it. Removing a value from the current branch does not erase old Git
+history.
+
+## Current limitations
+
+- File paths are passed through XCom, so a distributed executor would require
+  shared storage or object storage.
+- The load task creates its table at runtime; a larger system should manage
+  warehouse DDL through versioned migrations.
+- Data-quality failures are logged but are not yet persisted to a quarantine
+  table.
+- The portfolio dataset contains three fictional branches and is not intended to
+  model production scale.
+- This repository is a local portfolio demonstration, not a production
+  deployment.
+
+## What this project demonstrates
+
+- Building and scheduling an end-to-end Airflow DAG
+- Separating orchestration from reusable Python task logic
+- Applying explicit data-quality gates before warehouse loading
+- Designing idempotent PostgreSQL upserts
+- Passing task metadata safely through XCom
+- Generating deterministic synthetic test data
+- Managing credentials through validated runtime configuration
+- Reproducing a Python/Airflow environment with pinned dependencies

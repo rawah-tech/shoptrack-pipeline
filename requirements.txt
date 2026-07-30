@@ -1,0 +1,7 @@
+# Apache Airflow publishes Python-version-specific constraints for reproducible installs.
+--constraint https://raw.githubusercontent.com/apache/airflow/constraints-2.10.5/constraints-3.12.txt
+
+apache-airflow[postgres]==2.10.5
+Faker==30.8.2
+pandas==2.1.4
+psycopg2-binary==2.9.10
