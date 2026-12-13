@@ -1,20 +1,23 @@
+# Python environments and caches
 .venv/
+venv/
 __pycache__/
-*.pyc
-.env
-.env.*
-.vscode/
-
-# Python caches
-*.pyo
-*.pyd
+*.py[cod]
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.vscode/
 
-# Airflow runtime files
+# Local credentials (retain only the safe template)
+.env
+.env.*
+!.env.example
+
+# Airflow runtime state, configuration and logs
+.airflow/
 airflow.cfg
 airflow.cfg.*.bak
+airflow.cfg*.bak
 webserver_config.py
 airflow-webserver.pid
 *.pid
@@ -22,9 +25,11 @@ logs/
 
 # Local databases and backups
 *.db
+*.db-*
 *.sqlite
 *.sqlite3
+*.sqlite*.bak
 
-# Generated data
-data/landing/*.csv
+# Generated data; regenerate from scripts/generate_data.py
+data/landing/
 data/processed/

@@ -1,0 +1,59 @@
+name: Repository hygiene
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tracked-artifact-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check tracked files for runtime artifacts
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          import subprocess
+          import sys
+
+          paths = subprocess.check_output(["git", "ls-files", "-z"]).decode().split("\0")
+          paths = [path for path in paths if path]
+          forbidden = []
+          for path in paths:
+              name = pathlib.PurePosixPath(path).name
+              if (
+                  path.startswith(("logs/", "data/landing/", "data/processed/", ".airflow/"))
+                  or name in {"airflow.cfg", "webserver_config.py", "airflow-webserver.pid"}
+                  or (name.startswith("airflow.cfg.") and name.endswith(".bak"))
+                  or name.endswith((".log", ".pid", ".db", ".sqlite", ".sqlite3"))
+                  or (name.startswith(".env") and name != ".env.example")
+              ):
+                  forbidden.append(path)
+          if forbidden:
+              print("Tracked runtime artifacts:", *forbidden, sep="\n  ", file=sys.stderr)
+              sys.exit(1)
+          print(f"PASS: {len(paths)} tracked files; no generated runtime artifacts.")
+          PY
+      - name: Validate shell and Python syntax
+        run: |
+          bash -n scripts/airflow_env.sh
+          python3 - <<'PY'
+          from pathlib import Path
+          for folder in ("dags", "shoptrack", "scripts", "tests"):
+              for path in Path(folder).rglob("*.py"):
+                  compile(path.read_bytes(), str(path), "exec")
+          print("PASS: Bash and Python syntax.")
+          PY
+      - name: Verify ignore rules and no embedded database URL
+        run: |
+          git check-ignore -q .env
+          git check-ignore -q data/landing/sales_north.csv
+          git check-ignore -q data/processed/combined_sales_2026-01-01.csv
+          git check-ignore -q .airflow/airflow.db
+          ! git check-ignore -q .env.example
+          ! grep -Eq 'postgresql[+a-zA-Z0-9]*://[^ ]+:[^ ]+@' scripts/airflow_env.sh
+          echo 'PASS: secrets and generated files remain ignored.'
