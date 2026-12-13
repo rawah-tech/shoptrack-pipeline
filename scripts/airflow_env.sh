@@ -1,10 +1,31 @@
 #!/usr/bin/env bash
+# Source with: source scripts/airflow_env.sh
+# Never commit secrets to this script; use the ignored .env file.
+if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then
+  echo "Source this script: source scripts/airflow_env.sh" >&2
+  exit 1
+fi
 
-export AIRFLOW_HOME=~/shoptrack-pipeline
+SHOPTRACK_ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+if [[ ! -f "$SHOPTRACK_ROOT/.env" ]]; then
+  echo "Missing .env. Copy .env.example to .env and set your own credentials." >&2
+  return 1
+fi
 
-export AIRFLOW__CORE__EXECUTOR=CeleryExecutor
-export AIRFLOW__DATABASE__SQL_ALCHEMY_CONN='postgresql+psycopg2://airflow_user:Airflow123!@127.0.0.1:5432/airflow_meta'
-export AIRFLOW__CELERY__BROKER_URL='redis://127.0.0.1:6379/0'
-export AIRFLOW__CELERY__RESULT_BACKEND='db+postgresql://airflow_user:Airflow123!@127.0.0.1:5432/airflow_meta'
+# .env is a trusted local, untracked shell-format file.
+set -a
+# shellcheck source=/dev/null
+source "$SHOPTRACK_ROOT/.env"
+set +a
 
-source ~/shoptrack-pipeline/.venv/bin/activate
+export AIRFLOW_HOME="${AIRFLOW_HOME:-$SHOPTRACK_ROOT/.airflow}"
+export AIRFLOW__CORE__DAGS_FOLDER="${AIRFLOW__CORE__DAGS_FOLDER:-$SHOPTRACK_ROOT/dags}"
+export AIRFLOW__CORE__EXECUTOR="${AIRFLOW__CORE__EXECUTOR:-SequentialExecutor}"
+export AIRFLOW__CORE__LOAD_EXAMPLES="${AIRFLOW__CORE__LOAD_EXAMPLES:-False}"
+
+if [[ ! -f "$SHOPTRACK_ROOT/.venv/bin/activate" ]]; then
+  echo "Missing .venv; create it as documented in README." >&2
+  return 1
+fi
+# shellcheck source=/dev/null
+source "$SHOPTRACK_ROOT/.venv/bin/activate"

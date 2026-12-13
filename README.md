@@ -61,7 +61,6 @@ transitive dependency set reproducible.
 │       ├── transform.py
 │       └── validate.py
 ├── tests/
-│   ├── test_config.py
 │   └── test_pipeline_tasks.py
 ├── .env.example
 ├── requirements-dev.txt
@@ -70,7 +69,8 @@ transitive dependency set reproducible.
 
 Airflow configuration, logs, metadata databases, generated CSV files, local
 credentials, and virtual environments are runtime artifacts and are intentionally
-excluded from version control.
+excluded from version control. The CSV inputs are recreated with
+`python scripts/generate_data.py` rather than committed.
 
 ## Prerequisites
 
@@ -260,6 +260,32 @@ The validation and transform stages currently enforce:
 
 Each validation task records original, removed, and cleaned row counts so the
 reason for rejected data is visible in Airflow logs and XCom metadata.
+
+## Tracked runtime-data cleanup (December 2026)
+
+A repository audit found and removed **255 Airflow log files (~269 MB)**, five
+generated runtime/configuration/database files (including an Airflow SQLite
+metadata backup), and eight generated sales CSVs from the current Git tree.
+The pipeline's DAG, Python modules, tests, requirements, and data generator
+were retained. Use the generator in Quick start to recreate input data.
+
+The old scripts/airflow_env.sh also contained a database username/password
+inside PostgreSQL connection URLs. It now reads configuration from the
+ignored local .env file and defaults to local SequentialExecutor; users of
+CeleryExecutor must configure their own broker and result backend outside
+version control. Never reuse the previously published password; rotate it
+in any database where it was active. Treat Airflow webserver signing secrets
+and metadata database credentials from earlier commits as potentially exposed.
+
+**History warning:** Removing tracked files in a new commit does not erase
+them from older Git commits, clones, tags or forks. Before sharing credentials
+or real data, review exposure, rotate any live secrets, and arrange a
+coordinated history rewrite if required. Do not force-push shared history
+without coordinating with collaborators. A GitHub branch cleanup does not
+delete files from a developer's existing untracked local workspace.
+
+The repository hygiene GitHub Actions check verifies that generated data,
+Airflow logs, runtime configuration and .env files are never tracked again.
 
 ## Security and repository hygiene
 
