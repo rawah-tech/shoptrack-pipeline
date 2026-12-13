@@ -6,13 +6,7 @@ from pathlib import Path
 import pandas as pd
 import psycopg2
 
-from shoptrack.config import (
-    TARGET_DB_HOST,
-    TARGET_DB_NAME,
-    TARGET_DB_PASSWORD,
-    TARGET_DB_PORT,
-    TARGET_DB_USER,
-)
+from shoptrack.config import load_target_database_config
 
 
 def load_daily_sales_summary(combined_file_path: str, run_date: str) -> dict:
@@ -41,12 +35,15 @@ def load_daily_sales_summary(combined_file_path: str, run_date: str) -> dict:
     ]
     summary_df = summary_df[ordered_columns]
 
+    # Load credentials when the task executes, never during DAG import.
+    # The config dataclass hides its password from repr/log output.
+    settings = load_target_database_config()
     conn = psycopg2.connect(
-        host=TARGET_DB_HOST,
-        port=TARGET_DB_PORT,
-        dbname=TARGET_DB_NAME,
-        user=TARGET_DB_USER,
-        password=TARGET_DB_PASSWORD,
+        host=settings.host,
+        port=settings.port,
+        dbname=settings.name,
+        user=settings.user,
+        password=settings.password,
     )
 
     try:
