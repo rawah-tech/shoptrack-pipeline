@@ -1,0 +1,71 @@
+name: Pipeline unit and PostgreSQL integration tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: shoptrack_test
+          POSTGRES_USER: shoptrack_ci
+          POSTGRES_PASSWORD: ci-only-not-production
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U shoptrack_ci -d shoptrack_test"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 12
+    env:
+      SHOPTRACK_RUN_INTEGRATION: "1"
+      SHOPTRACK_DB_HOST: 127.0.0.1
+      SHOPTRACK_DB_PORT: "5432"
+      SHOPTRACK_DB_NAME: shoptrack_test
+      SHOPTRACK_DB_USER: shoptrack_ci
+      SHOPTRACK_DB_PASSWORD: ci-only-not-production
+      AIRFLOW_HOME: /tmp/shoptrack-ci-airflow
+      AIRFLOW__CORE__EXECUTOR: SequentialExecutor
+      AIRFLOW__CORE__LOAD_EXAMPLES: "False"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - name: Install pinned Airflow and pipeline dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+      - name: Import the Airflow DAG and confirm its tasks
+        run: |
+          python - <<'PY'
+          from dags.shoptrack_pipeline import dag
+          assert dag.dag_id == "shoptrack_daily_pipeline"
+          assert set(dag.task_ids) == {
+              "ingest_files",
+              "validate_data",
+              "combine_and_clean",
+              "load_to_database",
+          }, dag.task_ids
+          print("PASS: DAG imported with four expected tasks")
+          PY
+      - name: Run unit tests and end-to-end PostgreSQL upsert test
+        run: python -m unittest discover -s tests -v
+      - name: Verify generated output remains ignored
+        run: |
+          git check-ignore -q data/landing/sales_north.csv
+          git check-ignore -q data/processed/validated/sales_north.csv
+          git check-ignore -q data/processed/combined_sales_*.csv
+          test -z "$(git ls-files --others --exclude-standard data)"

@@ -216,6 +216,23 @@ No database credential is stored in Python source code. The password is also
 excluded from the configuration object's representation to reduce accidental
 logging.
 
+## Verified execution in GitHub Actions
+
+The [pipeline test workflow](.github/workflows/pipeline-tests.yml) uses
+Python 3.12, the pinned Apache Airflow dependencies and a disposable PostgreSQL
+16 service. It imports the four-task DAG, executes unit tests and runs a
+synthetic three-branch dataset through ingest, validation, transformation,
+and PostgreSQL loading **twice** to verify upsert idempotency.
+
+The warehouse connection is read from environment variables **when the load
+task executes**; no password is stored in the DAG or in tracked files.
+Synthetic test output is ignored by Git. The workflow does not use your local
+PostgreSQL database, Airflow metadata, or deployment credentials.
+
+This is a code-path integration test, not a full Airflow scheduler and
+Celery/Redis distributed-executor deployment test. Live deployments require
+separate operational acceptance tests.
+
 ## Validation and tests
 
 Run the fast unit tests without PostgreSQL or Airflow services:
